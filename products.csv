@@ -1,0 +1,543 @@
+product_id,product_name,category,cost_price,selling_price,stock_quantity,reorder_level,supplier,barcode,unit
+1,Premium Apple Small,Fruits & Vegetables,372.07,564.94,71,16,Supplier A,BAR000001,box
+2,Fresh Apple Small,Fruits & Vegetables,19.75,29.31,258,48,Supplier A,BAR000002,box
+3,Value Apple 2L,Fruits & Vegetables,212.66,379.38,142,10,Supplier B,BAR000003,pack
+4,Organic Apple 1kg,Fruits & Vegetables,81.96,200.34,172,16,Supplier A,BAR000004,pack
+5,Premium Apple 2kg,Fruits & Vegetables,424.51,842.59,413,12,Supplier D,BAR000005,box
+6,Premium Apple 500ml,Fruits & Vegetables,44.01,69.59,321,49,Supplier C,BAR000006,box
+7,Value Apple Medium,Fruits & Vegetables,27.68,41.42,148,15,Supplier B,BAR000007,piece
+8,Fresh Apple 1kg,Fruits & Vegetables,229.44,524.12,83,33,Supplier C,BAR000008,kg
+9,Organic Banana Medium,Fruits & Vegetables,306.52,436.02,373,25,Supplier B,BAR000009,pack
+10,Fresh Banana 1kg,Fruits & Vegetables,494.81,1005.45,285,24,Supplier C,BAR000010,piece
+11,Value Banana Small,Fruits & Vegetables,403.5,694.63,33,23,Supplier C,BAR000011,kg
+12,Select Banana 1L,Fruits & Vegetables,200.84,479.79,234,19,Supplier C,BAR000012,kg
+13,Value Banana 2L,Fruits & Vegetables,271.79,590.09,219,47,Supplier D,BAR000013,L
+14,Value Banana Large,Fruits & Vegetables,257.22,339.06,24,17,Supplier B,BAR000014,kg
+15,Classic Banana 500ml,Fruits & Vegetables,300.22,510.43,305,39,Supplier C,BAR000015,box
+16,Classic Banana Small,Fruits & Vegetables,341.74,460.98,453,44,Supplier C,BAR000016,L
+17,Organic Orange 500ml,Fruits & Vegetables,83.29,100.3,369,26,Supplier B,BAR000017,box
+18,Premium Orange 1kg,Fruits & Vegetables,421.63,784.22,101,19,Supplier C,BAR000018,kg
+19,Best Orange 2L,Fruits & Vegetables,459.65,909.48,250,11,Supplier A,BAR000019,L
+20,Value Tomato Small,Fruits & Vegetables,124.23,240.7,40,15,Supplier D,BAR000020,piece
+21,Classic Tomato 2L,Fruits & Vegetables,384.09,525.02,243,45,Supplier B,BAR000021,L
+22,Best Tomato,Fruits & Vegetables,214.45,316.39,276,22,Supplier C,BAR000022,pack
+23,Select Tomato 2kg,Fruits & Vegetables,221.86,415.51,61,25,Supplier B,BAR000023,piece
+24,Organic Tomato Small,Fruits & Vegetables,296.21,444.06,112,10,Supplier A,BAR000024,piece
+25,Premium Potato Small,Fruits & Vegetables,430.52,556.28,121,27,Supplier D,BAR000025,kg
+26,Best Potato Large,Fruits & Vegetables,363.06,852.14,295,40,Supplier B,BAR000026,pack
+27,Classic Potato 500ml,Fruits & Vegetables,99.25,131.61,220,32,Supplier D,BAR000027,pack
+28,Fresh Potato Small,Fruits & Vegetables,338.32,838.84,50,13,Supplier D,BAR000028,L
+29,Value Onion 500g,Fruits & Vegetables,99.15,176.8,216,21,Supplier C,BAR000029,pack
+30,Value Onion Medium,Fruits & Vegetables,224.35,520.44,281,16,Supplier A,BAR000030,box
+31,Classic Onion Small,Fruits & Vegetables,484.65,1165.23,434,25,Supplier B,BAR000031,pack
+32,Fresh Carrot 500g,Fruits & Vegetables,433.0,1027.59,84,34,Supplier A,BAR000032,pack
+33,Organic Carrot 1L,Fruits & Vegetables,146.2,307.83,374,45,Supplier D,BAR000033,kg
+34,Value Carrot 1kg,Fruits & Vegetables,112.76,143.88,376,44,Supplier A,BAR000034,L
+35,Premium Carrot Small,Fruits & Vegetables,294.17,545.3,436,43,Supplier B,BAR000035,piece
+36,Best Carrot Medium,Fruits & Vegetables,426.41,549.68,34,25,Supplier D,BAR000036,piece
+37,Best Carrot 500g,Fruits & Vegetables,291.56,364.94,41,36,Supplier C,BAR000037,L
+38,Select Lettuce 2kg,Fruits & Vegetables,123.15,211.14,343,29,Supplier D,BAR000038,L
+39,Classic Lettuce Medium,Fruits & Vegetables,9.61,19.29,288,16,Supplier A,BAR000039,box
+40,Value Lettuce 2L,Fruits & Vegetables,136.27,328.85,451,14,Supplier B,BAR000040,L
+41,Organic Lettuce Large,Fruits & Vegetables,221.9,422.98,154,49,Supplier A,BAR000041,box
+42,Select Spinach Medium,Fruits & Vegetables,469.77,645.74,59,16,Supplier B,BAR000042,L
+43,Organic Spinach,Fruits & Vegetables,109.26,179.81,351,50,Supplier C,BAR000043,box
+44,Fresh Spinach 1kg,Fruits & Vegetables,453.14,1042.19,47,50,Supplier D,BAR000044,L
+45,Premium Spinach Small,Fruits & Vegetables,170.11,233.06,134,20,Supplier D,BAR000045,box
+46,Select Spinach 500ml,Fruits & Vegetables,282.65,380.29,483,19,Supplier A,BAR000046,L
+47,Best Cucumber Large,Fruits & Vegetables,217.74,273.13,186,12,Supplier C,BAR000047,kg
+48,Select Cucumber 500g,Fruits & Vegetables,335.13,556.24,286,36,Supplier B,BAR000048,kg
+49,Classic Cucumber Large,Fruits & Vegetables,488.22,1100.45,451,36,Supplier A,BAR000049,kg
+50,Select Cucumber 2kg,Fruits & Vegetables,392.28,680.69,342,25,Supplier C,BAR000050,kg
+51,Classic Cucumber Medium,Fruits & Vegetables,194.36,243.02,240,24,Supplier B,BAR000051,pack
+52,Organic Cucumber 1kg,Fruits & Vegetables,411.17,959.14,114,11,Supplier B,BAR000052,pack
+53,Organic Cucumber 1kg,Fruits & Vegetables,432.85,1063.49,142,32,Supplier D,BAR000053,box
+54,Premium Milk Medium,Dairy & Eggs,439.13,676.08,297,26,Supplier A,BAR000054,piece
+55,Best Milk 500ml,Dairy & Eggs,176.12,391.4,223,48,Supplier A,BAR000055,pack
+56,Best Milk 500g,Dairy & Eggs,131.09,278.1,0,43,Supplier B,BAR000056,L
+57,Fresh Milk Medium,Dairy & Eggs,474.69,1137.83,319,30,Supplier A,BAR000057,L
+58,Best Milk 1kg,Dairy & Eggs,335.11,544.23,356,28,Supplier B,BAR000058,kg
+59,Select Cheese 500ml,Dairy & Eggs,340.27,807.68,315,46,Supplier C,BAR000059,pack
+60,Best Cheese Small,Dairy & Eggs,155.42,228.97,402,47,Supplier C,BAR000060,pack
+61,Fresh Cheese 1L,Dairy & Eggs,339.44,632.89,406,20,Supplier A,BAR000061,L
+62,Best Cheese,Dairy & Eggs,170.92,386.95,384,25,Supplier C,BAR000062,kg
+63,Classic Cheese 500g,Dairy & Eggs,77.94,98.21,243,49,Supplier A,BAR000063,pack
+64,Fresh Cheese,Dairy & Eggs,101.25,213.16,253,35,Supplier B,BAR000064,kg
+65,Select Yogurt Small,Dairy & Eggs,446.87,1036.1,453,16,Supplier D,BAR000065,kg
+66,Value Yogurt 2L,Dairy & Eggs,234.95,452.19,469,17,Supplier D,BAR000066,kg
+67,Classic Yogurt 1L,Dairy & Eggs,335.45,833.35,304,30,Supplier D,BAR000067,box
+68,Classic Yogurt 2L,Dairy & Eggs,216.24,514.42,228,20,Supplier D,BAR000068,pack
+69,Organic Yogurt 500g,Dairy & Eggs,420.73,656.55,398,43,Supplier D,BAR000069,kg
+70,Organic Yogurt 1L,Dairy & Eggs,43.35,68.12,139,31,Supplier C,BAR000070,box
+71,Premium Yogurt Large,Dairy & Eggs,79.66,135.26,78,23,Supplier A,BAR000071,pack
+72,Fresh Yogurt 2kg,Dairy & Eggs,273.59,476.19,105,36,Supplier D,BAR000072,box
+73,Premium Butter,Dairy & Eggs,193.29,233.43,180,29,Supplier D,BAR000073,pack
+74,Best Butter 2L,Dairy & Eggs,400.93,949.06,249,24,Supplier C,BAR000074,pack
+75,Fresh Butter Small,Dairy & Eggs,197.48,408.69,408,35,Supplier B,BAR000075,pack
+76,Value Butter,Dairy & Eggs,269.39,640.88,303,46,Supplier A,BAR000076,piece
+77,Select Butter 500ml,Dairy & Eggs,72.17,129.92,25,26,Supplier D,BAR000077,L
+78,Value Butter 1L,Dairy & Eggs,166.79,365.2,194,27,Supplier D,BAR000078,L
+79,Classic Butter Medium,Dairy & Eggs,237.8,516.91,26,32,Supplier B,BAR000079,piece
+80,Classic Butter Small,Dairy & Eggs,378.35,921.09,102,11,Supplier B,BAR000080,kg
+81,Fresh Eggs Medium,Dairy & Eggs,284.16,421.51,358,26,Supplier C,BAR000081,kg
+82,Best Eggs,Dairy & Eggs,482.05,1028.63,398,20,Supplier C,BAR000082,piece
+83,Best Eggs Small,Dairy & Eggs,464.8,905.68,464,34,Supplier D,BAR000083,kg
+84,Premium Eggs,Dairy & Eggs,346.85,699.05,52,29,Supplier A,BAR000084,box
+85,Organic Cream 2L,Dairy & Eggs,217.05,365.02,259,31,Supplier A,BAR000085,pack
+86,Classic Cream 1L,Dairy & Eggs,57.24,140.18,325,39,Supplier B,BAR000086,pack
+87,Value Cream 2L,Dairy & Eggs,482.91,749.05,413,44,Supplier D,BAR000087,pack
+88,Classic Cottage Cheese,Dairy & Eggs,137.86,318.07,425,15,Supplier C,BAR000088,pack
+89,Value Cottage Cheese 1L,Dairy & Eggs,287.08,593.87,172,11,Supplier D,BAR000089,L
+90,Value Cottage Cheese 1L,Dairy & Eggs,110.0,246.09,174,27,Supplier C,BAR000090,box
+91,Premium Cottage Cheese 2L,Dairy & Eggs,474.29,621.93,368,36,Supplier D,BAR000091,box
+92,Classic Cottage Cheese 500g,Dairy & Eggs,346.85,707.46,251,38,Supplier A,BAR000092,piece
+93,Organic Cottage Cheese 500g,Dairy & Eggs,205.18,311.11,339,47,Supplier C,BAR000093,pack
+94,Best Sour Cream 2kg,Dairy & Eggs,215.62,467.83,169,32,Supplier D,BAR000094,L
+95,Organic Sour Cream 1kg,Dairy & Eggs,119.12,254.64,161,17,Supplier B,BAR000095,kg
+96,Value Sour Cream 1L,Dairy & Eggs,141.87,278.98,389,43,Supplier C,BAR000096,piece
+97,Classic Sour Cream 500g,Dairy & Eggs,151.64,253.11,154,10,Supplier B,BAR000097,L
+98,Premium Sour Cream Small,Dairy & Eggs,278.91,587.56,64,50,Supplier D,BAR000098,piece
+99,Classic Sour Cream Small,Dairy & Eggs,289.16,523.44,225,31,Supplier B,BAR000099,piece
+100,Organic Sour Cream 1L,Dairy & Eggs,61.47,78.99,251,14,Supplier A,BAR000100,kg
+101,Classic Chicken Breast,Meat & Seafood,474.82,622.36,127,17,Supplier D,BAR000101,box
+102,Best Chicken Breast,Meat & Seafood,116.72,219.36,230,38,Supplier C,BAR000102,box
+103,Fresh Chicken Breast 1kg,Meat & Seafood,286.47,366.19,491,16,Supplier B,BAR000103,kg
+104,Organic Chicken Breast Medium,Meat & Seafood,82.74,117.98,38,20,Supplier A,BAR000104,pack
+105,Select Ground Beef,Meat & Seafood,237.61,295.21,147,28,Supplier D,BAR000105,piece
+106,Select Ground Beef 500g,Meat & Seafood,462.34,1028.33,320,47,Supplier B,BAR000106,pack
+107,Premium Ground Beef 2L,Meat & Seafood,116.28,162.06,136,19,Supplier A,BAR000107,piece
+108,Value Ground Beef 1kg,Meat & Seafood,299.55,680.43,471,28,Supplier D,BAR000108,piece
+109,Fresh Ground Beef 1kg,Meat & Seafood,351.37,852.24,256,44,Supplier D,BAR000109,pack
+110,Premium Ground Beef,Meat & Seafood,24.73,43.57,165,48,Supplier C,BAR000110,piece
+111,Value Salmon,Meat & Seafood,295.63,362.73,391,27,Supplier A,BAR000111,kg
+112,Fresh Salmon 2L,Meat & Seafood,327.5,783.02,92,47,Supplier D,BAR000112,pack
+113,Premium Salmon 1L,Meat & Seafood,177.24,289.49,343,16,Supplier B,BAR000113,L
+114,Select Shrimp 1L,Meat & Seafood,147.67,358.65,416,45,Supplier A,BAR000114,pack
+115,Premium Shrimp 2kg,Meat & Seafood,129.94,175.51,395,35,Supplier A,BAR000115,box
+116,Fresh Shrimp 500ml,Meat & Seafood,31.83,59.65,318,41,Supplier D,BAR000116,piece
+117,Value Shrimp 1kg,Meat & Seafood,276.86,666.12,224,41,Supplier A,BAR000117,piece
+118,Select Shrimp,Meat & Seafood,400.66,850.49,159,45,Supplier A,BAR000118,box
+119,Fresh Shrimp Medium,Meat & Seafood,116.23,266.61,58,39,Supplier A,BAR000119,kg
+120,Select Pork Chops 1kg,Meat & Seafood,256.89,399.58,427,40,Supplier D,BAR000120,kg
+121,Fresh Pork Chops 2L,Meat & Seafood,76.6,110.9,306,42,Supplier B,BAR000121,piece
+122,Organic Pork Chops 500ml,Meat & Seafood,173.24,385.29,136,10,Supplier C,BAR000122,L
+123,Classic Pork Chops,Meat & Seafood,292.06,601.04,443,19,Supplier D,BAR000123,box
+124,Fresh Pork Chops 2kg,Meat & Seafood,169.56,371.63,193,39,Supplier C,BAR000124,kg
+125,Select Pork Chops 500g,Meat & Seafood,288.04,433.11,397,36,Supplier A,BAR000125,L
+126,Fresh Turkey 500ml,Meat & Seafood,196.11,404.53,420,19,Supplier D,BAR000126,piece
+127,Value Turkey 2L,Meat & Seafood,482.85,787.81,51,38,Supplier A,BAR000127,box
+128,Fresh Turkey Small,Meat & Seafood,362.61,628.39,335,19,Supplier A,BAR000128,pack
+129,Classic Turkey 1kg,Meat & Seafood,172.59,362.53,332,15,Supplier C,BAR000129,box
+130,Fresh Turkey 2kg,Meat & Seafood,315.27,742.04,249,44,Supplier A,BAR000130,box
+131,Premium Turkey 500g,Meat & Seafood,317.42,760.92,116,15,Supplier D,BAR000131,piece
+132,Classic Turkey Medium,Meat & Seafood,224.62,472.2,462,11,Supplier A,BAR000132,L
+133,Classic Turkey Small,Meat & Seafood,150.22,253.47,74,25,Supplier D,BAR000133,box
+134,Classic Tuna Large,Meat & Seafood,89.14,116.12,445,34,Supplier B,BAR000134,pack
+135,Best Tuna Large,Meat & Seafood,119.93,243.37,235,26,Supplier A,BAR000135,pack
+136,Organic Tuna 2L,Meat & Seafood,83.2,147.62,176,47,Supplier C,BAR000136,pack
+137,Select Tuna 1kg,Meat & Seafood,231.13,368.13,196,40,Supplier A,BAR000137,kg
+138,Fresh Tuna,Meat & Seafood,182.68,289.48,358,28,Supplier A,BAR000138,pack
+139,Organic Tuna Small,Meat & Seafood,285.13,596.36,381,13,Supplier D,BAR000139,L
+140,Classic Tuna 500g,Meat & Seafood,305.5,506.52,325,22,Supplier C,BAR000140,kg
+141,Select Tuna Medium,Meat & Seafood,452.18,922.56,158,38,Supplier A,BAR000141,box
+142,Select Crab Large,Meat & Seafood,49.62,78.58,382,36,Supplier B,BAR000142,kg
+143,Value Crab 2L,Meat & Seafood,438.85,735.34,256,27,Supplier B,BAR000143,L
+144,Classic Crab 1L,Meat & Seafood,483.86,766.28,445,31,Supplier A,BAR000144,pack
+145,Premium Crab Large,Meat & Seafood,378.3,564.92,346,35,Supplier C,BAR000145,piece
+146,Classic Crab 500ml,Meat & Seafood,11.89,22.56,232,33,Supplier C,BAR000146,box
+147,Classic White Bread 2kg,Bakery,58.63,88.18,12,49,Supplier C,BAR000147,box
+148,Value White Bread Medium,Bakery,319.52,576.27,358,29,Supplier D,BAR000148,piece
+149,Value White Bread Small,Bakery,473.4,755.39,252,17,Supplier A,BAR000149,kg
+150,Best White Bread Large,Bakery,197.38,332.06,486,44,Supplier D,BAR000150,box
+151,Select White Bread Large,Bakery,443.28,909.34,426,41,Supplier D,BAR000151,L
+152,Premium White Bread 2kg,Bakery,112.55,200.13,120,33,Supplier A,BAR000152,L
+153,Select Whole Wheat Bread 2kg,Bakery,34.97,54.51,495,17,Supplier D,BAR000153,piece
+154,Select Whole Wheat Bread 500g,Bakery,322.64,637.63,10,13,Supplier C,BAR000154,kg
+155,Value Whole Wheat Bread,Bakery,106.58,242.87,283,23,Supplier B,BAR000155,kg
+156,Organic Whole Wheat Bread Large,Bakery,395.38,780.79,141,19,Supplier B,BAR000156,box
+157,Organic Whole Wheat Bread Large,Bakery,59.41,138.21,67,10,Supplier C,BAR000157,kg
+158,Best Whole Wheat Bread 2kg,Bakery,12.81,19.79,64,36,Supplier A,BAR000158,piece
+159,Fresh Whole Wheat Bread 1L,Bakery,390.12,728.44,55,38,Supplier B,BAR000159,box
+160,Select Croissant 2L,Bakery,154.31,314.23,15,13,Supplier D,BAR000160,pack
+161,Fresh Croissant Medium,Bakery,247.68,590.13,37,15,Supplier C,BAR000161,box
+162,Value Croissant Medium,Bakery,67.46,135.7,299,45,Supplier C,BAR000162,pack
+163,Best Bagel 1kg,Bakery,229.59,456.21,50,17,Supplier B,BAR000163,pack
+164,Fresh Bagel 500g,Bakery,209.84,477.52,204,36,Supplier A,BAR000164,L
+165,Fresh Bagel 2kg,Bakery,334.23,563.71,78,40,Supplier A,BAR000165,piece
+166,Classic Bagel Medium,Bakery,51.15,67.8,378,33,Supplier B,BAR000166,box
+167,Premium Bagel,Bakery,478.53,923.65,343,17,Supplier D,BAR000167,L
+168,Classic Bagel 500ml,Bakery,434.71,929.14,495,28,Supplier C,BAR000168,L
+169,Premium Bagel,Bakery,256.17,358.93,246,24,Supplier A,BAR000169,L
+170,Organic Muffin Medium,Bakery,382.49,744.45,413,37,Supplier A,BAR000170,box
+171,Select Muffin 1kg,Bakery,19.33,30.06,390,29,Supplier C,BAR000171,L
+172,Premium Muffin Large,Bakery,435.58,843.38,205,14,Supplier B,BAR000172,piece
+173,Premium Muffin 2L,Bakery,111.49,194.64,174,20,Supplier C,BAR000173,L
+174,Select Muffin 2kg,Bakery,389.53,754.86,43,13,Supplier B,BAR000174,kg
+175,Classic Muffin,Bakery,29.63,38.7,226,37,Supplier D,BAR000175,box
+176,Fresh Muffin 500ml,Bakery,140.22,305.88,58,32,Supplier D,BAR000176,piece
+177,Select Donut,Bakery,245.88,508.3,23,24,Supplier D,BAR000177,box
+178,Premium Donut Small,Bakery,106.19,257.93,392,18,Supplier C,BAR000178,L
+179,Organic Donut Medium,Bakery,8.83,19.17,89,18,Supplier D,BAR000179,box
+180,Select Donut 500g,Bakery,252.63,576.85,412,32,Supplier A,BAR000180,pack
+181,Classic Donut Small,Bakery,220.93,397.16,39,30,Supplier D,BAR000181,box
+182,Select Cake 500ml,Bakery,148.31,256.06,494,30,Supplier B,BAR000182,box
+183,Fresh Cake 2kg,Bakery,48.62,111.72,124,37,Supplier D,BAR000183,box
+184,Premium Cake 500ml,Bakery,435.91,945.73,113,31,Supplier B,BAR000184,piece
+185,Best Cake Medium,Bakery,267.65,388.65,397,32,Supplier C,BAR000185,kg
+186,Value Cake Medium,Bakery,77.49,112.86,308,19,Supplier A,BAR000186,kg
+187,Classic Cake 1L,Bakery,234.66,453.56,296,38,Supplier C,BAR000187,L
+188,Fresh Cookies Medium,Bakery,237.12,479.17,407,27,Supplier A,BAR000188,L
+189,Best Cookies Medium,Bakery,158.65,283.58,29,33,Supplier C,BAR000189,piece
+190,Select Cookies Medium,Bakery,309.43,575.29,236,47,Supplier A,BAR000190,pack
+191,Classic Cookies,Bakery,327.66,530.15,243,42,Supplier B,BAR000191,piece
+192,Premium Water 2kg,Beverages,491.28,643.39,330,21,Supplier A,BAR000192,kg
+193,Select Water 1L,Beverages,495.54,932.25,312,20,Supplier C,BAR000193,L
+194,Organic Water 500ml,Beverages,207.34,340.01,306,13,Supplier C,BAR000194,piece
+195,Organic Water Medium,Beverages,281.19,478.74,129,48,Supplier B,BAR000195,L
+196,Premium Water,Beverages,333.49,797.63,158,35,Supplier B,BAR000196,box
+197,Select Water Medium,Beverages,158.24,267.38,405,31,Supplier B,BAR000197,box
+198,Select Soda 500ml,Beverages,256.7,314.12,158,21,Supplier B,BAR000198,L
+199,Classic Soda 1L,Beverages,100.04,250.1,79,14,Supplier C,BAR000199,piece
+200,Best Soda 2L,Beverages,418.38,982.69,19,31,Supplier B,BAR000200,box
+201,Value Juice Large,Beverages,94.52,198.56,319,20,Supplier D,BAR000201,piece
+202,Fresh Juice 2kg,Beverages,339.8,512.69,227,49,Supplier C,BAR000202,pack
+203,Value Juice 2L,Beverages,123.39,302.96,401,40,Supplier B,BAR000203,L
+204,Select Juice,Beverages,492.3,886.23,144,34,Supplier D,BAR000204,kg
+205,Classic Juice 500g,Beverages,401.62,554.2,128,13,Supplier D,BAR000205,L
+206,Best Juice Medium,Beverages,357.14,668.1,63,28,Supplier A,BAR000206,kg
+207,Fresh Coffee 2L,Beverages,77.94,137.85,484,24,Supplier D,BAR000207,L
+208,Premium Coffee 500ml,Beverages,31.36,58.1,120,34,Supplier A,BAR000208,L
+209,Value Coffee Small,Beverages,162.75,216.26,365,31,Supplier B,BAR000209,kg
+210,Premium Coffee 1kg,Beverages,459.11,832.91,425,18,Supplier D,BAR000210,pack
+211,Best Coffee Small,Beverages,453.4,555.28,110,19,Supplier D,BAR000211,piece
+212,Value Tea 1kg,Beverages,65.31,98.62,327,49,Supplier D,BAR000212,piece
+213,Premium Tea 1L,Beverages,300.39,366.89,263,46,Supplier B,BAR000213,kg
+214,Organic Tea 500ml,Beverages,5.77,9.57,292,36,Supplier B,BAR000214,piece
+215,Best Tea 2kg,Beverages,38.5,72.53,259,42,Supplier A,BAR000215,pack
+216,Classic Tea 1L,Beverages,26.55,45.21,191,26,Supplier A,BAR000216,L
+217,Organic Energy Drink 500g,Beverages,367.81,741.77,395,47,Supplier C,BAR000217,kg
+218,Premium Energy Drink 2kg,Beverages,275.28,621.46,89,39,Supplier D,BAR000218,kg
+219,Classic Energy Drink Large,Beverages,36.23,80.03,234,12,Supplier C,BAR000219,kg
+220,Classic Sports Drink 500g,Beverages,443.47,714.11,158,42,Supplier D,BAR000220,box
+221,Fresh Sports Drink 1kg,Beverages,23.13,47.21,146,32,Supplier A,BAR000221,L
+222,Organic Sports Drink Medium,Beverages,400.67,708.4,204,38,Supplier D,BAR000222,L
+223,Fresh Beer 1L,Beverages,186.84,417.86,136,15,Supplier D,BAR000223,piece
+224,Fresh Beer,Beverages,497.57,713.81,150,30,Supplier A,BAR000224,piece
+225,Organic Beer 1kg,Beverages,156.72,310.84,218,20,Supplier D,BAR000225,L
+226,Fresh Beer Small,Beverages,364.77,870.01,314,37,Supplier C,BAR000226,piece
+227,Select Wine 500ml,Beverages,184.84,414.3,347,20,Supplier A,BAR000227,kg
+228,Classic Wine,Beverages,340.65,602.82,64,14,Supplier B,BAR000228,L
+229,Organic Wine 500ml,Beverages,474.99,589.99,78,38,Supplier C,BAR000229,L
+230,Classic Chips Medium,Snacks,289.09,545.89,203,30,Supplier C,BAR000230,kg
+231,Premium Chips Small,Snacks,369.16,682.49,198,45,Supplier A,BAR000231,L
+232,Classic Chips 1kg,Snacks,353.5,522.81,313,28,Supplier D,BAR000232,kg
+233,Premium Chips Large,Snacks,427.15,763.6,460,38,Supplier A,BAR000233,L
+234,Select Chips 2kg,Snacks,356.22,682.16,148,29,Supplier B,BAR000234,kg
+235,Classic Chips 2kg,Snacks,256.83,348.72,102,18,Supplier B,BAR000235,pack
+236,Organic Crackers 2L,Snacks,288.28,521.1,282,18,Supplier A,BAR000236,piece
+237,Organic Crackers 500ml,Snacks,499.8,1066.84,269,36,Supplier D,BAR000237,box
+238,Premium Crackers Large,Snacks,486.33,989.7,230,39,Supplier C,BAR000238,kg
+239,Select Nuts,Snacks,95.07,233.51,221,42,Supplier A,BAR000239,piece
+240,Best Nuts Large,Snacks,155.54,219.4,478,24,Supplier C,BAR000240,box
+241,Organic Nuts Medium,Snacks,129.05,261.4,282,27,Supplier B,BAR000241,L
+242,Best Nuts 2L,Snacks,51.25,104.21,303,47,Supplier B,BAR000242,kg
+243,Select Nuts,Snacks,361.71,718.6,431,46,Supplier A,BAR000243,piece
+244,Premium Nuts Small,Snacks,474.53,1045.07,135,23,Supplier D,BAR000244,box
+245,Select Nuts Small,Snacks,251.53,506.91,148,29,Supplier D,BAR000245,kg
+246,Fresh Candy 1kg,Snacks,229.5,480.85,80,38,Supplier D,BAR000246,pack
+247,Fresh Candy 500g,Snacks,173.4,240.47,441,30,Supplier C,BAR000247,pack
+248,Value Candy 2kg,Snacks,259.92,347.78,123,39,Supplier A,BAR000248,L
+249,Fresh Candy 500g,Snacks,74.73,94.59,484,34,Supplier D,BAR000249,kg
+250,Classic Candy Large,Snacks,407.67,984.07,369,30,Supplier B,BAR000250,kg
+251,Fresh Candy 2L,Snacks,236.07,553.06,254,11,Supplier A,BAR000251,pack
+252,Best Candy 1L,Snacks,483.51,715.44,180,13,Supplier A,BAR000252,L
+253,Fresh Candy,Snacks,441.76,905.85,240,28,Supplier A,BAR000253,piece
+254,Value Chocolate 1kg,Snacks,365.12,800.71,187,12,Supplier D,BAR000254,piece
+255,Best Chocolate 2L,Snacks,101.35,194.51,37,34,Supplier D,BAR000255,box
+256,Organic Chocolate,Snacks,341.8,462.95,499,16,Supplier D,BAR000256,L
+257,Classic Chocolate 2kg,Snacks,281.13,470.97,73,22,Supplier D,BAR000257,box
+258,Premium Chocolate Small,Snacks,24.26,51.62,411,40,Supplier D,BAR000258,kg
+259,Best Chocolate 2L,Snacks,74.19,178.86,163,20,Supplier D,BAR000259,box
+260,Classic Popcorn 1kg,Snacks,298.89,555.79,260,44,Supplier D,BAR000260,box
+261,Organic Popcorn 1L,Snacks,408.8,686.32,344,17,Supplier D,BAR000261,box
+262,Organic Popcorn Small,Snacks,300.47,464.28,335,47,Supplier B,BAR000262,piece
+263,Best Popcorn 1L,Snacks,89.4,180.39,317,34,Supplier B,BAR000263,kg
+264,Premium Popcorn,Snacks,474.36,637.0,9,38,Supplier C,BAR000264,pack
+265,Value Popcorn 500ml,Snacks,346.8,601.17,396,49,Supplier D,BAR000265,piece
+266,Select Popcorn Large,Snacks,261.75,504.96,339,40,Supplier D,BAR000266,L
+267,Value Popcorn 1L,Snacks,456.5,750.95,181,26,Supplier D,BAR000267,kg
+268,Organic Pretzels 2L,Snacks,152.76,370.28,152,28,Supplier B,BAR000268,pack
+269,Organic Pretzels 1L,Snacks,177.66,428.84,407,27,Supplier C,BAR000269,piece
+270,Best Pretzels 2L,Snacks,192.95,477.4,419,32,Supplier B,BAR000270,L
+271,Premium Pretzels 1kg,Snacks,477.88,622.55,473,38,Supplier C,BAR000271,pack
+272,Value Trail Mix 2L,Snacks,139.21,268.76,139,18,Supplier A,BAR000272,box
+273,Select Trail Mix,Snacks,123.44,156.27,463,43,Supplier B,BAR000273,kg
+274,Premium Trail Mix Medium,Snacks,209.58,446.94,51,18,Supplier A,BAR000274,box
+275,Value Trail Mix 500ml,Snacks,328.18,769.53,243,40,Supplier B,BAR000275,L
+276,Organic Frozen Pizza Small,Frozen Foods,454.43,598.17,293,24,Supplier A,BAR000276,kg
+277,Fresh Frozen Pizza Large,Frozen Foods,467.29,582.82,428,35,Supplier D,BAR000277,kg
+278,Select Frozen Pizza 1kg,Frozen Foods,438.99,532.08,290,48,Supplier A,BAR000278,L
+279,Organic Frozen Pizza 1L,Frozen Foods,494.6,942.85,252,18,Supplier D,BAR000279,L
+280,Value Frozen Pizza Medium,Frozen Foods,168.69,362.76,331,26,Supplier B,BAR000280,piece
+281,Organic Ice Cream 1kg,Frozen Foods,286.05,624.87,89,49,Supplier D,BAR000281,pack
+282,Best Ice Cream 2kg,Frozen Foods,47.94,99.24,94,18,Supplier D,BAR000282,L
+283,Value Ice Cream Small,Frozen Foods,134.09,201.96,385,27,Supplier C,BAR000283,L
+284,Best Ice Cream,Frozen Foods,10.66,21.85,354,25,Supplier A,BAR000284,piece
+285,Fresh Ice Cream 1kg,Frozen Foods,84.06,175.84,472,29,Supplier A,BAR000285,L
+286,Organic Ice Cream,Frozen Foods,114.32,279.46,244,19,Supplier D,BAR000286,box
+287,Organic Ice Cream 500ml,Frozen Foods,352.46,841.19,387,44,Supplier B,BAR000287,kg
+288,Select Ice Cream,Frozen Foods,437.2,571.17,228,43,Supplier C,BAR000288,piece
+289,Premium Frozen Vegetables Small,Frozen Foods,415.24,985.68,103,46,Supplier B,BAR000289,kg
+290,Organic Frozen Vegetables 2L,Frozen Foods,223.71,466.3,367,47,Supplier D,BAR000290,piece
+291,Best Frozen Vegetables 1L,Frozen Foods,405.3,725.27,262,36,Supplier D,BAR000291,box
+292,Premium Frozen Vegetables 2L,Frozen Foods,233.88,525.99,370,11,Supplier D,BAR000292,L
+293,Classic Frozen Vegetables Small,Frozen Foods,374.17,730.31,23,37,Supplier C,BAR000293,piece
+294,Best Frozen Vegetables Small,Frozen Foods,467.62,603.1,478,40,Supplier A,BAR000294,L
+295,Fresh Frozen Vegetables Large,Frozen Foods,385.64,846.7,500,36,Supplier C,BAR000295,pack
+296,Classic Frozen Chicken 500ml,Frozen Foods,190.94,398.6,338,44,Supplier B,BAR000296,L
+297,Premium Frozen Chicken Large,Frozen Foods,496.46,849.43,65,24,Supplier A,BAR000297,piece
+298,Organic Frozen Chicken 1L,Frozen Foods,338.38,645.55,272,34,Supplier B,BAR000298,kg
+299,Fresh Frozen Chicken 2kg,Frozen Foods,81.79,118.19,448,17,Supplier A,BAR000299,pack
+300,Best Frozen Chicken Small,Frozen Foods,124.13,159.81,304,12,Supplier D,BAR000300,box
+301,Select Frozen Chicken Small,Frozen Foods,126.14,158.62,224,24,Supplier B,BAR000301,piece
+302,Best Frozen Fish 1kg,Frozen Foods,120.91,289.13,294,30,Supplier C,BAR000302,kg
+303,Organic Frozen Fish Large,Frozen Foods,492.92,925.52,211,29,Supplier C,BAR000303,piece
+304,Best Frozen Fish,Frozen Foods,440.46,1050.52,320,37,Supplier D,BAR000304,piece
+305,Organic Frozen Fish 500ml,Frozen Foods,393.97,636.01,213,36,Supplier B,BAR000305,L
+306,Value Shampoo 2L,Personal Care,239.39,551.59,153,19,Supplier D,BAR000306,piece
+307,Best Shampoo 500ml,Personal Care,484.05,931.54,68,34,Supplier B,BAR000307,L
+308,Value Shampoo 2kg,Personal Care,325.12,779.93,433,33,Supplier A,BAR000308,box
+309,Select Shampoo 500g,Personal Care,30.51,51.57,309,48,Supplier A,BAR000309,piece
+310,Value Shampoo,Personal Care,363.53,700.34,245,23,Supplier C,BAR000310,L
+311,Premium Shampoo 500g,Personal Care,468.89,1149.11,60,40,Supplier B,BAR000311,box
+312,Value Soap 500ml,Personal Care,457.99,878.29,397,28,Supplier D,BAR000312,pack
+313,Best Soap 2kg,Personal Care,157.67,262.92,451,41,Supplier D,BAR000313,piece
+314,Classic Soap 1L,Personal Care,382.01,617.44,104,33,Supplier C,BAR000314,pack
+315,Premium Soap,Personal Care,432.72,936.25,8,26,Supplier D,BAR000315,L
+316,Value Soap 500g,Personal Care,168.28,285.03,426,25,Supplier D,BAR000316,box
+317,Select Soap 2kg,Personal Care,132.38,300.25,494,41,Supplier D,BAR000317,kg
+318,Select Soap 2kg,Personal Care,88.79,189.69,250,21,Supplier A,BAR000318,box
+319,Premium Soap Medium,Personal Care,472.87,978.22,391,10,Supplier D,BAR000319,kg
+320,Value Toothpaste Medium,Personal Care,355.05,430.28,258,39,Supplier C,BAR000320,piece
+321,Best Toothpaste,Personal Care,456.81,939.69,8,10,Supplier D,BAR000321,piece
+322,Premium Toothpaste 2L,Personal Care,362.49,687.45,146,11,Supplier D,BAR000322,kg
+323,Premium Toothpaste Medium,Personal Care,264.57,400.36,317,43,Supplier C,BAR000323,L
+324,Organic Toothpaste 500ml,Personal Care,44.11,107.94,235,46,Supplier B,BAR000324,kg
+325,Organic Toothpaste Medium,Personal Care,328.6,760.93,388,12,Supplier A,BAR000325,pack
+326,Fresh Toothpaste 500ml,Personal Care,278.59,354.63,4,20,Supplier A,BAR000326,pack
+327,Classic Toothpaste 500ml,Personal Care,324.23,528.71,500,16,Supplier A,BAR000327,kg
+328,Classic Deodorant,Personal Care,240.37,302.99,38,27,Supplier A,BAR000328,kg
+329,Classic Deodorant 2kg,Personal Care,12.75,18.73,73,35,Supplier A,BAR000329,L
+330,Value Deodorant,Personal Care,124.03,283.41,199,44,Supplier C,BAR000330,pack
+331,Classic Deodorant Large,Personal Care,396.3,830.69,40,42,Supplier C,BAR000331,piece
+332,Fresh Razor 500g,Personal Care,420.14,690.19,393,49,Supplier D,BAR000332,L
+333,Premium Razor 1kg,Personal Care,392.86,701.54,116,32,Supplier D,BAR000333,pack
+334,Value Razor,Personal Care,332.03,435.42,316,28,Supplier B,BAR000334,piece
+335,Organic Lotion Large,Personal Care,193.1,428.5,78,34,Supplier C,BAR000335,L
+336,Premium Lotion Medium,Personal Care,7.57,12.12,184,27,Supplier A,BAR000336,kg
+337,Premium Lotion Large,Personal Care,218.33,420.08,262,36,Supplier A,BAR000337,piece
+338,Organic Face Wash 2L,Personal Care,51.07,100.99,166,34,Supplier A,BAR000338,L
+339,Fresh Face Wash 500ml,Personal Care,390.69,836.97,286,25,Supplier B,BAR000339,pack
+340,Value Face Wash Large,Personal Care,138.11,213.92,74,14,Supplier B,BAR000340,pack
+341,Fresh Detergent 1kg,Household,244.69,318.1,128,25,Supplier D,BAR000341,box
+342,Best Detergent 500g,Household,231.64,318.77,3,35,Supplier C,BAR000342,box
+343,Fresh Detergent 2kg,Household,222.91,392.28,421,48,Supplier B,BAR000343,L
+344,Organic Detergent,Household,473.9,692.42,160,21,Supplier D,BAR000344,L
+345,Organic Detergent 1L,Household,484.04,1072.91,166,34,Supplier C,BAR000345,pack
+346,Premium Paper Towels,Household,103.9,259.38,92,45,Supplier A,BAR000346,pack
+347,Select Paper Towels 500g,Household,222.04,350.54,354,14,Supplier D,BAR000347,pack
+348,Value Paper Towels 1kg,Household,124.8,256.62,366,37,Supplier D,BAR000348,piece
+349,Fresh Paper Towels,Household,242.22,416.87,259,36,Supplier A,BAR000349,L
+350,Select Paper Towels 2L,Household,298.94,714.08,55,25,Supplier C,BAR000350,kg
+351,Best Trash Bags Small,Household,283.79,578.52,331,35,Supplier C,BAR000351,pack
+352,Premium Trash Bags Small,Household,53.81,80.1,382,43,Supplier B,BAR000352,pack
+353,Organic Trash Bags 500ml,Household,234.22,487.98,353,42,Supplier B,BAR000353,L
+354,Premium Trash Bags 1L,Household,56.75,98.79,492,15,Supplier A,BAR000354,kg
+355,Organic Trash Bags 1kg,Household,174.82,388.02,266,40,Supplier C,BAR000355,pack
+356,Premium Trash Bags 1L,Household,362.39,648.02,34,29,Supplier A,BAR000356,piece
+357,Premium Trash Bags 2kg,Household,325.75,677.65,84,25,Supplier B,BAR000357,box
+358,Value Trash Bags 2kg,Household,282.13,690.09,118,35,Supplier B,BAR000358,kg
+359,Select Batteries 500ml,Household,200.81,433.47,452,22,Supplier D,BAR000359,box
+360,Fresh Batteries 500ml,Household,7.2,10.65,142,14,Supplier A,BAR000360,box
+361,Value Batteries 2kg,Household,166.36,298.59,134,41,Supplier C,BAR000361,box
+362,Fresh Batteries,Household,199.31,268.77,180,39,Supplier B,BAR000362,L
+363,Best Batteries,Household,46.95,64.52,60,25,Supplier C,BAR000363,piece
+364,Value Batteries 2kg,Household,348.25,649.16,214,48,Supplier B,BAR000364,box
+365,Fresh Batteries 500ml,Household,96.95,196.44,355,21,Supplier B,BAR000365,pack
+366,Organic Batteries Large,Household,97.61,223.97,317,13,Supplier C,BAR000366,piece
+367,Value Light Bulbs 500g,Household,408.53,1002.12,258,41,Supplier D,BAR000367,pack
+368,Fresh Light Bulbs 1L,Household,246.91,322.83,15,24,Supplier C,BAR000368,piece
+369,Organic Light Bulbs 500g,Household,271.12,384.63,234,46,Supplier D,BAR000369,box
+370,Best Light Bulbs Medium,Household,288.49,446.66,278,33,Supplier A,BAR000370,pack
+371,Best Light Bulbs 500g,Household,494.94,659.82,424,25,Supplier C,BAR000371,piece
+372,Fresh Light Bulbs 1kg,Household,177.55,401.57,224,17,Supplier B,BAR000372,kg
+373,Best Cleaning Spray 2kg,Household,431.22,859.57,219,20,Supplier B,BAR000373,kg
+374,Classic Cleaning Spray 500g,Household,403.69,783.6,272,27,Supplier B,BAR000374,L
+375,Select Cleaning Spray 1kg,Household,148.22,229.38,439,42,Supplier A,BAR000375,kg
+376,Classic Cleaning Spray 500ml,Household,459.79,1144.98,443,18,Supplier B,BAR000376,kg
+377,Value Cleaning Spray 2kg,Household,415.1,909.03,346,35,Supplier D,BAR000377,kg
+378,Best Cleaning Spray 1kg,Household,315.77,532.93,38,50,Supplier A,BAR000378,pack
+379,Best Cleaning Spray 1kg,Household,348.88,816.56,232,41,Supplier C,BAR000379,box
+380,Premium Cleaning Spray Medium,Household,366.81,658.78,340,32,Supplier A,BAR000380,box
+381,Value USB Cable 500ml,Electronics,413.3,761.77,165,28,Supplier C,BAR000381,box
+382,Best USB Cable Large,Electronics,285.24,522.26,175,13,Supplier A,BAR000382,piece
+383,Select USB Cable 1L,Electronics,13.06,31.45,80,38,Supplier D,BAR000383,piece
+384,Fresh USB Cable 500g,Electronics,497.87,1186.04,451,29,Supplier B,BAR000384,L
+385,Premium USB Cable 2kg,Electronics,128.94,217.06,462,20,Supplier A,BAR000385,pack
+386,Select USB Cable 1kg,Electronics,364.36,794.96,219,15,Supplier A,BAR000386,piece
+387,Fresh Phone Case Medium,Electronics,70.69,105.61,348,38,Supplier A,BAR000387,piece
+388,Select Phone Case 2kg,Electronics,409.47,1017.37,216,18,Supplier D,BAR000388,piece
+389,Value Phone Case 500ml,Electronics,49.22,110.63,52,30,Supplier C,BAR000389,L
+390,Value Phone Case 500ml,Electronics,387.86,845.19,68,19,Supplier A,BAR000390,box
+391,Premium Headphones,Electronics,326.76,579.06,369,23,Supplier B,BAR000391,pack
+392,Best Headphones 1L,Electronics,430.68,565.35,51,18,Supplier A,BAR000392,box
+393,Select Headphones 500ml,Electronics,179.01,314.74,405,18,Supplier B,BAR000393,L
+394,Select Headphones Medium,Electronics,127.84,253.29,369,48,Supplier C,BAR000394,piece
+395,Classic Headphones 1kg,Electronics,106.7,212.23,96,35,Supplier C,BAR000395,piece
+396,Classic Headphones 500g,Electronics,249.97,336.6,255,50,Supplier A,BAR000396,box
+397,Premium Headphones 2kg,Electronics,467.29,640.92,440,46,Supplier D,BAR000397,L
+398,Select Charger Large,Electronics,382.55,933.72,394,14,Supplier A,BAR000398,box
+399,Premium Charger Small,Electronics,134.78,168.71,30,35,Supplier C,BAR000399,box
+400,Classic Charger 500ml,Electronics,214.67,369.87,327,44,Supplier B,BAR000400,L
+401,Premium Charger 1kg,Electronics,44.12,105.76,498,19,Supplier C,BAR000401,pack
+402,Best Charger Medium,Electronics,158.53,280.4,488,25,Supplier A,BAR000402,kg
+403,Premium Charger 500ml,Electronics,62.41,124.57,28,29,Supplier B,BAR000403,piece
+404,Premium Charger Large,Electronics,352.24,497.71,487,32,Supplier C,BAR000404,kg
+405,Value Mouse Pad 1kg,Electronics,367.8,497.81,460,11,Supplier C,BAR000405,pack
+406,Organic Mouse Pad 2L,Electronics,36.62,77.85,295,50,Supplier A,BAR000406,pack
+407,Fresh Mouse Pad 2L,Electronics,183.26,338.94,290,20,Supplier C,BAR000407,kg
+408,Organic Mouse Pad Medium,Electronics,447.66,929.5,59,24,Supplier A,BAR000408,piece
+409,Classic Mouse Pad Small,Electronics,126.05,228.57,196,19,Supplier B,BAR000409,piece
+410,Classic Keyboard 500ml,Electronics,116.14,176.85,468,30,Supplier C,BAR000410,piece
+411,Best Keyboard 2kg,Electronics,64.1,133.03,26,21,Supplier B,BAR000411,box
+412,Premium Keyboard 500ml,Electronics,39.12,70.6,144,29,Supplier C,BAR000412,piece
+413,Best Keyboard 1L,Electronics,8.94,13.06,288,29,Supplier B,BAR000413,pack
+414,Organic Keyboard,Electronics,486.07,1213.78,397,22,Supplier B,BAR000414,kg
+415,Premium Keyboard 500ml,Electronics,16.84,32.06,325,10,Supplier C,BAR000415,piece
+416,Classic Keyboard 500ml,Electronics,425.26,912.34,53,23,Supplier B,BAR000416,pack
+417,Premium T-Shirt Large,Clothing,357.27,471.93,471,24,Supplier D,BAR000417,L
+418,Fresh T-Shirt Medium,Clothing,292.48,543.15,326,35,Supplier A,BAR000418,box
+419,Best T-Shirt Small,Clothing,220.32,540.55,121,28,Supplier C,BAR000419,L
+420,Classic T-Shirt 500ml,Clothing,351.86,758.6,162,38,Supplier C,BAR000420,kg
+421,Premium T-Shirt 500g,Clothing,72.38,159.32,55,19,Supplier A,BAR000421,kg
+422,Fresh T-Shirt 1L,Clothing,160.45,217.72,183,23,Supplier D,BAR000422,L
+423,Organic Jeans Medium,Clothing,49.76,111.95,155,48,Supplier A,BAR000423,kg
+424,Classic Jeans 2kg,Clothing,78.42,166.6,495,32,Supplier D,BAR000424,box
+425,Premium Jeans 1kg,Clothing,133.78,332.83,15,35,Supplier D,BAR000425,box
+426,Select Jeans 2L,Clothing,128.68,231.71,411,18,Supplier A,BAR000426,piece
+427,Premium Jeans 500g,Clothing,69.7,158.27,190,50,Supplier A,BAR000427,box
+428,Best Jeans 1kg,Clothing,459.13,595.71,33,22,Supplier D,BAR000428,kg
+429,Classic Socks 2kg,Clothing,65.65,159.2,25,20,Supplier D,BAR000429,pack
+430,Fresh Socks Small,Clothing,194.45,341.19,181,23,Supplier B,BAR000430,L
+431,Organic Socks 1L,Clothing,442.29,550.67,317,49,Supplier B,BAR000431,L
+432,Fresh Underwear 2L,Clothing,242.12,318.15,196,18,Supplier D,BAR000432,kg
+433,Select Underwear 2L,Clothing,128.33,319.84,278,11,Supplier D,BAR000433,L
+434,Fresh Underwear 2L,Clothing,391.81,645.41,289,42,Supplier C,BAR000434,pack
+435,Organic Underwear Large,Clothing,17.9,35.37,15,27,Supplier A,BAR000435,pack
+436,Best Underwear 2kg,Clothing,384.59,961.28,498,20,Supplier A,BAR000436,kg
+437,Select Underwear 500g,Clothing,136.93,309.62,469,13,Supplier B,BAR000437,box
+438,Organic Jacket Large,Clothing,92.17,181.6,412,32,Supplier A,BAR000438,L
+439,Best Jacket,Clothing,75.34,183.29,428,41,Supplier C,BAR000439,kg
+440,Fresh Jacket Small,Clothing,49.68,74.64,112,11,Supplier D,BAR000440,piece
+441,Organic Jacket,Clothing,104.72,143.43,367,21,Supplier C,BAR000441,piece
+442,Premium Jacket Large,Clothing,295.37,706.64,396,17,Supplier C,BAR000442,piece
+443,Organic Jacket 500ml,Clothing,295.08,483.2,165,18,Supplier B,BAR000443,pack
+444,Fresh Shoes 2kg,Clothing,91.23,224.37,355,49,Supplier C,BAR000444,kg
+445,Select Shoes,Clothing,408.15,690.55,375,28,Supplier B,BAR000445,kg
+446,Select Shoes Small,Clothing,474.65,1154.97,200,46,Supplier A,BAR000446,kg
+447,Best Shoes 2kg,Clothing,460.91,1132.82,113,50,Supplier A,BAR000447,pack
+448,Value Shoes 2kg,Clothing,373.94,564.42,163,20,Supplier A,BAR000448,L
+449,Fresh Shoes Small,Clothing,136.28,207.75,34,32,Supplier C,BAR000449,piece
+450,Select Shoes Small,Clothing,28.83,51.02,214,20,Supplier D,BAR000450,pack
+451,Fresh Shoes 2kg,Clothing,275.28,366.63,245,46,Supplier B,BAR000451,kg
+452,Premium Diapers Small,Baby Care,150.98,243.73,487,16,Supplier A,BAR000452,L
+453,Value Diapers 500ml,Baby Care,84.65,109.83,482,15,Supplier C,BAR000453,box
+454,Best Diapers 1L,Baby Care,353.73,622.82,334,20,Supplier D,BAR000454,kg
+455,Premium Diapers Medium,Baby Care,168.89,416.6,209,45,Supplier C,BAR000455,L
+456,Organic Diapers 500g,Baby Care,52.48,89.78,281,41,Supplier B,BAR000456,piece
+457,Organic Diapers Small,Baby Care,216.66,342.95,338,50,Supplier D,BAR000457,kg
+458,Premium Baby Food 500g,Baby Care,89.56,141.45,41,40,Supplier A,BAR000458,L
+459,Classic Baby Food 500ml,Baby Care,238.12,562.76,135,15,Supplier D,BAR000459,kg
+460,Organic Baby Food 500ml,Baby Care,187.85,334.28,134,38,Supplier D,BAR000460,L
+461,Classic Baby Wipes 1kg,Baby Care,284.3,397.02,356,16,Supplier A,BAR000461,L
+462,Classic Baby Wipes 2L,Baby Care,209.92,458.34,116,45,Supplier A,BAR000462,pack
+463,Classic Baby Wipes 2L,Baby Care,212.22,402.4,443,40,Supplier B,BAR000463,pack
+464,Organic Baby Wipes Medium,Baby Care,200.43,463.02,17,42,Supplier B,BAR000464,piece
+465,Value Formula Large,Baby Care,486.22,1094.48,64,12,Supplier D,BAR000465,piece
+466,Select Formula 500ml,Baby Care,104.95,238.17,75,48,Supplier C,BAR000466,L
+467,Select Formula Medium,Baby Care,48.08,92.47,282,30,Supplier C,BAR000467,box
+468,Fresh Formula Small,Baby Care,394.34,792.61,267,36,Supplier A,BAR000468,pack
+469,Value Formula Large,Baby Care,285.46,558.78,493,16,Supplier A,BAR000469,box
+470,Classic Formula Medium,Baby Care,393.94,916.98,450,32,Supplier D,BAR000470,L
+471,Select Baby Shampoo 1L,Baby Care,288.15,522.98,88,27,Supplier D,BAR000471,kg
+472,Best Baby Shampoo,Baby Care,342.0,589.0,202,31,Supplier B,BAR000472,piece
+473,Select Baby Shampoo 1L,Baby Care,460.81,1090.34,10,31,Supplier C,BAR000473,L
+474,Organic Baby Shampoo 1L,Baby Care,429.83,898.48,497,24,Supplier B,BAR000474,L
+475,Select Baby Shampoo 1L,Baby Care,388.15,627.69,373,36,Supplier A,BAR000475,kg
+476,Fresh Baby Shampoo 500g,Baby Care,457.15,790.56,248,43,Supplier C,BAR000476,piece
+477,Classic Dog Food Large,Pet Care,37.48,79.55,206,18,Supplier A,BAR000477,kg
+478,Value Dog Food 500g,Pet Care,419.3,639.15,233,13,Supplier C,BAR000478,kg
+479,Organic Dog Food 2kg,Pet Care,412.64,766.13,325,17,Supplier A,BAR000479,kg
+480,Organic Dog Food 1L,Pet Care,299.05,427.9,445,40,Supplier C,BAR000480,L
+481,Value Dog Food 1kg,Pet Care,375.74,787.37,145,11,Supplier D,BAR000481,piece
+482,Value Dog Food,Pet Care,391.02,578.17,113,24,Supplier B,BAR000482,L
+483,Select Dog Food 500ml,Pet Care,259.07,602.08,495,10,Supplier D,BAR000483,kg
+484,Value Cat Food,Pet Care,401.43,598.49,311,29,Supplier C,BAR000484,pack
+485,Fresh Cat Food 2kg,Pet Care,232.2,344.51,154,43,Supplier D,BAR000485,box
+486,Premium Cat Food Small,Pet Care,258.2,532.17,431,33,Supplier C,BAR000486,L
+487,Select Cat Food Medium,Pet Care,243.46,398.59,141,50,Supplier C,BAR000487,L
+488,Organic Cat Food 1kg,Pet Care,98.24,183.95,123,13,Supplier D,BAR000488,L
+489,Select Cat Food Large,Pet Care,362.04,742.91,151,26,Supplier D,BAR000489,pack
+490,Fresh Cat Food Small,Pet Care,293.6,732.0,417,22,Supplier C,BAR000490,kg
+491,Select Cat Food 2L,Pet Care,320.97,583.67,481,32,Supplier C,BAR000491,kg
+492,Best Pet Toys Large,Pet Care,150.42,272.56,379,26,Supplier B,BAR000492,L
+493,Select Pet Toys Medium,Pet Care,115.02,171.42,446,29,Supplier D,BAR000493,L
+494,Organic Pet Toys 1kg,Pet Care,294.86,531.6,60,40,Supplier A,BAR000494,box
+495,Best Pet Toys,Pet Care,40.25,94.84,256,17,Supplier D,BAR000495,box
+496,Organic Pet Toys 500ml,Pet Care,31.76,73.38,70,22,Supplier C,BAR000496,pack
+497,Best Pet Toys 1L,Pet Care,75.9,176.17,92,15,Supplier D,BAR000497,L
+498,Select Pet Toys Large,Pet Care,160.14,204.25,231,27,Supplier B,BAR000498,kg
+499,Best Pet Toys Large,Pet Care,247.34,542.33,45,18,Supplier D,BAR000499,pack
+500,Fresh Litter 1L,Pet Care,194.74,243.24,102,33,Supplier A,BAR000500,L
+501,Classic Litter 2L,Pet Care,99.34,206.6,320,25,Supplier B,BAR000501,L
+502,Organic Litter Large,Pet Care,55.84,103.55,156,20,Supplier A,BAR000502,piece
+503,Organic Litter 1kg,Pet Care,230.68,432.84,268,31,Supplier D,BAR000503,kg
+504,Organic Litter 1L,Pet Care,182.83,264.18,485,35,Supplier A,BAR000504,kg
+505,Value Litter Large,Pet Care,109.54,134.57,258,20,Supplier A,BAR000505,L
+506,Select Pet Treats Small,Pet Care,190.72,387.62,394,44,Supplier A,BAR000506,box
+507,Premium Pet Treats Medium,Pet Care,328.52,402.66,353,17,Supplier D,BAR000507,pack
+508,Fresh Pet Treats Medium,Pet Care,275.9,501.23,78,23,Supplier A,BAR000508,L
+509,Fresh Pet Treats Medium,Pet Care,332.93,516.36,310,18,Supplier D,BAR000509,piece
+510,Best Pet Treats,Pet Care,63.28,85.32,54,41,Supplier B,BAR000510,box
+511,Value Pet Treats 1kg,Pet Care,416.59,1026.92,183,36,Supplier C,BAR000511,kg
+512,Premium Pet Treats 2L,Pet Care,250.7,368.53,477,40,Supplier C,BAR000512,kg
+513,Premium Pet Treats Small,Pet Care,337.46,802.8,427,46,Supplier D,BAR000513,kg
+514,Classic Vitamins 2L,Health & Wellness,42.15,90.23,463,26,Supplier B,BAR000514,pack
+515,Organic Vitamins 1kg,Health & Wellness,234.82,312.25,89,12,Supplier C,BAR000515,L
+516,Classic Vitamins 2kg,Health & Wellness,215.87,291.57,435,12,Supplier A,BAR000516,kg
+517,Select Protein Powder Large,Health & Wellness,167.69,396.23,489,49,Supplier C,BAR000517,piece
+518,Organic Protein Powder 2kg,Health & Wellness,95.52,164.39,492,39,Supplier C,BAR000518,pack
+519,Select Protein Powder 1L,Health & Wellness,400.95,819.34,408,20,Supplier A,BAR000519,kg
+520,Select Protein Powder Small,Health & Wellness,490.88,1127.87,53,36,Supplier D,BAR000520,box
+521,Select Protein Powder 1L,Health & Wellness,94.72,160.42,183,49,Supplier A,BAR000521,kg
+522,Fresh Protein Powder 1L,Health & Wellness,60.9,105.64,23,14,Supplier C,BAR000522,L
+523,Premium Protein Powder 2L,Health & Wellness,384.93,750.48,289,24,Supplier C,BAR000523,box
+524,Best Protein Powder,Health & Wellness,52.14,107.42,127,40,Supplier C,BAR000524,pack
+525,Classic Supplements 2L,Health & Wellness,446.57,891.71,5,20,Supplier D,BAR000525,pack
+526,Classic Supplements Large,Health & Wellness,42.06,77.35,123,31,Supplier C,BAR000526,piece
+527,Best Supplements 500g,Health & Wellness,277.5,469.59,418,25,Supplier A,BAR000527,pack
+528,Fresh Supplements,Health & Wellness,226.81,524.74,228,30,Supplier A,BAR000528,pack
+529,Select First Aid Small,Health & Wellness,55.81,96.89,285,45,Supplier A,BAR000529,piece
+530,Classic First Aid,Health & Wellness,481.77,977.41,455,42,Supplier B,BAR000530,pack
+531,Organic First Aid 2kg,Health & Wellness,413.53,935.23,432,39,Supplier C,BAR000531,box
+532,Classic First Aid,Health & Wellness,301.98,643.72,186,38,Supplier A,BAR000532,piece
+533,Classic First Aid 500g,Health & Wellness,6.09,10.12,324,28,Supplier C,BAR000533,piece
+534,Premium First Aid Large,Health & Wellness,248.75,564.26,380,36,Supplier A,BAR000534,L
+535,Best First Aid 500g,Health & Wellness,97.83,235.7,201,23,Supplier D,BAR000535,kg
+536,Select First Aid 2kg,Health & Wellness,58.34,101.44,474,50,Supplier A,BAR000536,pack
+537,Select Thermometer,Health & Wellness,478.31,657.69,255,10,Supplier A,BAR000537,box
+538,Fresh Thermometer,Health & Wellness,244.05,454.14,471,21,Supplier B,BAR000538,kg
+539,Premium Thermometer 500ml,Health & Wellness,330.47,656.98,164,42,Supplier D,BAR000539,pack
+540,Best Thermometer 500g,Health & Wellness,140.43,344.43,496,28,Supplier D,BAR000540,kg
+541,Value Thermometer 500ml,Health & Wellness,303.25,713.36,262,29,Supplier C,BAR000541,box
+542,Select Thermometer 500g,Health & Wellness,104.44,210.07,148,32,Supplier B,BAR000542,kg

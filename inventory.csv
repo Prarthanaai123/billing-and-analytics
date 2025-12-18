@@ -1,0 +1,543 @@
+product_id,product_name,category,current_stock,reorder_level,reorder_quantity,supplier,last_restocked,status,unit_cost,total_value
+1,Premium Apple Small,Fruits & Vegetables,71,16,183,Supplier A,2025-11-12,In Stock,372.07,26416.97
+2,Fresh Apple Small,Fruits & Vegetables,258,48,160,Supplier A,2025-10-13,In Stock,19.75,5095.5
+3,Value Apple 2L,Fruits & Vegetables,142,10,104,Supplier B,2025-10-13,In Stock,212.66,30197.72
+4,Organic Apple 1kg,Fruits & Vegetables,172,16,139,Supplier A,2025-11-18,In Stock,81.96,14097.12
+5,Premium Apple 2kg,Fruits & Vegetables,413,12,156,Supplier D,2025-12-08,In Stock,424.51,175322.63
+6,Premium Apple 500ml,Fruits & Vegetables,321,49,61,Supplier C,2025-11-08,In Stock,44.01,14127.21
+7,Value Apple Medium,Fruits & Vegetables,148,15,187,Supplier B,2025-10-15,In Stock,27.68,4096.64
+8,Fresh Apple 1kg,Fruits & Vegetables,83,33,199,Supplier C,2025-09-23,In Stock,229.44,19043.52
+9,Organic Banana Medium,Fruits & Vegetables,373,25,173,Supplier B,2025-09-14,In Stock,306.52,114331.96
+10,Fresh Banana 1kg,Fruits & Vegetables,285,24,162,Supplier C,2025-09-20,In Stock,494.81,141020.85
+11,Value Banana Small,Fruits & Vegetables,33,23,139,Supplier C,2025-10-09,In Stock,403.5,13315.5
+12,Select Banana 1L,Fruits & Vegetables,234,19,138,Supplier C,2025-11-30,In Stock,200.84,46996.56
+13,Value Banana 2L,Fruits & Vegetables,219,47,72,Supplier D,2025-09-14,In Stock,271.79,59522.01
+14,Value Banana Large,Fruits & Vegetables,24,17,55,Supplier B,2025-12-08,In Stock,257.22,6173.28
+15,Classic Banana 500ml,Fruits & Vegetables,305,39,85,Supplier C,2025-09-22,In Stock,300.22,91567.1
+16,Classic Banana Small,Fruits & Vegetables,453,44,115,Supplier C,2025-11-17,In Stock,341.74,154808.22
+17,Organic Orange 500ml,Fruits & Vegetables,369,26,90,Supplier B,2025-12-03,In Stock,83.29,30734.01
+18,Premium Orange 1kg,Fruits & Vegetables,101,19,99,Supplier C,2025-11-04,In Stock,421.63,42584.63
+19,Best Orange 2L,Fruits & Vegetables,250,11,145,Supplier A,2025-11-24,In Stock,459.65,114912.5
+20,Value Tomato Small,Fruits & Vegetables,40,15,184,Supplier D,2025-10-08,In Stock,124.23,4969.2
+21,Classic Tomato 2L,Fruits & Vegetables,243,45,124,Supplier B,2025-10-24,In Stock,384.09,93333.87
+22,Best Tomato,Fruits & Vegetables,276,22,73,Supplier C,2025-11-10,In Stock,214.45,59188.2
+23,Select Tomato 2kg,Fruits & Vegetables,61,25,151,Supplier B,2025-10-07,In Stock,221.86,13533.46
+24,Organic Tomato Small,Fruits & Vegetables,112,10,126,Supplier A,2025-09-28,In Stock,296.21,33175.52
+25,Premium Potato Small,Fruits & Vegetables,121,27,60,Supplier D,2025-11-21,In Stock,430.52,52092.92
+26,Best Potato Large,Fruits & Vegetables,295,40,58,Supplier B,2025-11-09,In Stock,363.06,107102.7
+27,Classic Potato 500ml,Fruits & Vegetables,220,32,196,Supplier D,2025-11-13,In Stock,99.25,21835.0
+28,Fresh Potato Small,Fruits & Vegetables,50,13,190,Supplier D,2025-09-14,In Stock,338.32,16916.0
+29,Value Onion 500g,Fruits & Vegetables,216,21,62,Supplier C,2025-10-26,In Stock,99.15,21416.4
+30,Value Onion Medium,Fruits & Vegetables,281,16,55,Supplier A,2025-10-29,In Stock,224.35,63042.35
+31,Classic Onion Small,Fruits & Vegetables,434,25,199,Supplier B,2025-10-24,In Stock,484.65,210338.1
+32,Fresh Carrot 500g,Fruits & Vegetables,84,34,184,Supplier A,2025-10-18,In Stock,433.0,36372.0
+33,Organic Carrot 1L,Fruits & Vegetables,374,45,163,Supplier D,2025-09-24,In Stock,146.2,54678.8
+34,Value Carrot 1kg,Fruits & Vegetables,376,44,135,Supplier A,2025-10-24,In Stock,112.76,42397.76
+35,Premium Carrot Small,Fruits & Vegetables,436,43,175,Supplier B,2025-11-03,In Stock,294.17,128258.12
+36,Best Carrot Medium,Fruits & Vegetables,34,25,157,Supplier D,2025-11-18,In Stock,426.41,14497.94
+37,Best Carrot 500g,Fruits & Vegetables,41,36,196,Supplier C,2025-10-16,In Stock,291.56,11953.96
+38,Select Lettuce 2kg,Fruits & Vegetables,343,29,108,Supplier D,2025-11-03,In Stock,123.15,42240.45
+39,Classic Lettuce Medium,Fruits & Vegetables,288,16,71,Supplier A,2025-12-10,In Stock,9.61,2767.68
+40,Value Lettuce 2L,Fruits & Vegetables,451,14,52,Supplier B,2025-09-15,In Stock,136.27,61457.77
+41,Organic Lettuce Large,Fruits & Vegetables,154,49,53,Supplier A,2025-10-07,In Stock,221.9,34172.6
+42,Select Spinach Medium,Fruits & Vegetables,59,16,192,Supplier B,2025-11-09,In Stock,469.77,27716.43
+43,Organic Spinach,Fruits & Vegetables,351,50,78,Supplier C,2025-10-17,In Stock,109.26,38350.26
+44,Fresh Spinach 1kg,Fruits & Vegetables,47,50,143,Supplier D,2025-09-19,Low Stock,453.14,21297.58
+45,Premium Spinach Small,Fruits & Vegetables,134,20,99,Supplier D,2025-10-25,In Stock,170.11,22794.74
+46,Select Spinach 500ml,Fruits & Vegetables,483,19,150,Supplier A,2025-11-27,In Stock,282.65,136519.95
+47,Best Cucumber Large,Fruits & Vegetables,186,12,76,Supplier C,2025-10-06,In Stock,217.74,40499.64
+48,Select Cucumber 500g,Fruits & Vegetables,286,36,171,Supplier B,2025-10-26,In Stock,335.13,95847.18
+49,Classic Cucumber Large,Fruits & Vegetables,451,36,192,Supplier A,2025-09-18,In Stock,488.22,220187.22
+50,Select Cucumber 2kg,Fruits & Vegetables,342,25,161,Supplier C,2025-11-06,In Stock,392.28,134159.76
+51,Classic Cucumber Medium,Fruits & Vegetables,240,24,154,Supplier B,2025-12-08,In Stock,194.36,46646.4
+52,Organic Cucumber 1kg,Fruits & Vegetables,114,11,136,Supplier B,2025-10-25,In Stock,411.17,46873.38
+53,Organic Cucumber 1kg,Fruits & Vegetables,142,32,159,Supplier D,2025-09-22,In Stock,432.85,61464.7
+54,Premium Milk Medium,Dairy & Eggs,297,26,193,Supplier A,2025-11-28,In Stock,439.13,130421.61
+55,Best Milk 500ml,Dairy & Eggs,223,48,184,Supplier A,2025-11-22,In Stock,176.12,39274.76
+56,Best Milk 500g,Dairy & Eggs,0,43,83,Supplier B,2025-10-20,Out of Stock,131.09,0.0
+57,Fresh Milk Medium,Dairy & Eggs,319,30,117,Supplier A,2025-10-01,In Stock,474.69,151426.11
+58,Best Milk 1kg,Dairy & Eggs,356,28,54,Supplier B,2025-12-09,In Stock,335.11,119299.16
+59,Select Cheese 500ml,Dairy & Eggs,315,46,172,Supplier C,2025-10-05,In Stock,340.27,107185.05
+60,Best Cheese Small,Dairy & Eggs,402,47,90,Supplier C,2025-10-15,In Stock,155.42,62478.84
+61,Fresh Cheese 1L,Dairy & Eggs,406,20,90,Supplier A,2025-10-07,In Stock,339.44,137812.64
+62,Best Cheese,Dairy & Eggs,384,25,56,Supplier C,2025-11-19,In Stock,170.92,65633.28
+63,Classic Cheese 500g,Dairy & Eggs,243,49,50,Supplier A,2025-10-22,In Stock,77.94,18939.42
+64,Fresh Cheese,Dairy & Eggs,253,35,153,Supplier B,2025-11-18,In Stock,101.25,25616.25
+65,Select Yogurt Small,Dairy & Eggs,453,16,156,Supplier D,2025-09-27,In Stock,446.87,202432.11
+66,Value Yogurt 2L,Dairy & Eggs,469,17,139,Supplier D,2025-11-28,In Stock,234.95,110191.55
+67,Classic Yogurt 1L,Dairy & Eggs,304,30,148,Supplier D,2025-09-24,In Stock,335.45,101976.8
+68,Classic Yogurt 2L,Dairy & Eggs,228,20,125,Supplier D,2025-12-09,In Stock,216.24,49302.72
+69,Organic Yogurt 500g,Dairy & Eggs,398,43,164,Supplier D,2025-10-23,In Stock,420.73,167450.54
+70,Organic Yogurt 1L,Dairy & Eggs,139,31,54,Supplier C,2025-09-17,In Stock,43.35,6025.65
+71,Premium Yogurt Large,Dairy & Eggs,78,23,158,Supplier A,2025-09-24,In Stock,79.66,6213.48
+72,Fresh Yogurt 2kg,Dairy & Eggs,105,36,151,Supplier D,2025-12-02,In Stock,273.59,28726.95
+73,Premium Butter,Dairy & Eggs,180,29,88,Supplier D,2025-09-24,In Stock,193.29,34792.2
+74,Best Butter 2L,Dairy & Eggs,249,24,124,Supplier C,2025-11-03,In Stock,400.93,99831.57
+75,Fresh Butter Small,Dairy & Eggs,408,35,78,Supplier B,2025-11-25,In Stock,197.48,80571.84
+76,Value Butter,Dairy & Eggs,303,46,61,Supplier A,2025-10-22,In Stock,269.39,81625.17
+77,Select Butter 500ml,Dairy & Eggs,25,26,169,Supplier D,2025-10-29,Low Stock,72.17,1804.25
+78,Value Butter 1L,Dairy & Eggs,194,27,192,Supplier D,2025-11-07,In Stock,166.79,32357.26
+79,Classic Butter Medium,Dairy & Eggs,26,32,85,Supplier B,2025-11-05,Low Stock,237.8,6182.8
+80,Classic Butter Small,Dairy & Eggs,102,11,76,Supplier B,2025-10-26,In Stock,378.35,38591.7
+81,Fresh Eggs Medium,Dairy & Eggs,358,26,157,Supplier C,2025-09-30,In Stock,284.16,101729.28
+82,Best Eggs,Dairy & Eggs,398,20,57,Supplier C,2025-11-07,In Stock,482.05,191855.9
+83,Best Eggs Small,Dairy & Eggs,464,34,84,Supplier D,2025-11-05,In Stock,464.8,215667.2
+84,Premium Eggs,Dairy & Eggs,52,29,187,Supplier A,2025-12-07,In Stock,346.85,18036.2
+85,Organic Cream 2L,Dairy & Eggs,259,31,126,Supplier A,2025-10-30,In Stock,217.05,56215.95
+86,Classic Cream 1L,Dairy & Eggs,325,39,181,Supplier B,2025-10-20,In Stock,57.24,18603.0
+87,Value Cream 2L,Dairy & Eggs,413,44,69,Supplier D,2025-09-21,In Stock,482.91,199441.83
+88,Classic Cottage Cheese,Dairy & Eggs,425,15,129,Supplier C,2025-12-01,In Stock,137.86,58590.5
+89,Value Cottage Cheese 1L,Dairy & Eggs,172,11,62,Supplier D,2025-11-03,In Stock,287.08,49377.76
+90,Value Cottage Cheese 1L,Dairy & Eggs,174,27,88,Supplier C,2025-11-24,In Stock,110.0,19140.0
+91,Premium Cottage Cheese 2L,Dairy & Eggs,368,36,198,Supplier D,2025-11-22,In Stock,474.29,174538.72
+92,Classic Cottage Cheese 500g,Dairy & Eggs,251,38,97,Supplier A,2025-10-15,In Stock,346.85,87059.35
+93,Organic Cottage Cheese 500g,Dairy & Eggs,339,47,158,Supplier C,2025-10-09,In Stock,205.18,69556.02
+94,Best Sour Cream 2kg,Dairy & Eggs,169,32,120,Supplier D,2025-12-12,In Stock,215.62,36439.78
+95,Organic Sour Cream 1kg,Dairy & Eggs,161,17,156,Supplier B,2025-11-06,In Stock,119.12,19178.32
+96,Value Sour Cream 1L,Dairy & Eggs,389,43,50,Supplier C,2025-12-04,In Stock,141.87,55187.43
+97,Classic Sour Cream 500g,Dairy & Eggs,154,10,173,Supplier B,2025-10-23,In Stock,151.64,23352.56
+98,Premium Sour Cream Small,Dairy & Eggs,64,50,147,Supplier D,2025-10-20,In Stock,278.91,17850.24
+99,Classic Sour Cream Small,Dairy & Eggs,225,31,107,Supplier B,2025-10-29,In Stock,289.16,65061.0
+100,Organic Sour Cream 1L,Dairy & Eggs,251,14,89,Supplier A,2025-11-06,In Stock,61.47,15428.97
+101,Classic Chicken Breast,Meat & Seafood,127,17,89,Supplier D,2025-09-17,In Stock,474.82,60302.14
+102,Best Chicken Breast,Meat & Seafood,230,38,84,Supplier C,2025-11-14,In Stock,116.72,26845.6
+103,Fresh Chicken Breast 1kg,Meat & Seafood,491,16,134,Supplier B,2025-12-01,In Stock,286.47,140656.77
+104,Organic Chicken Breast Medium,Meat & Seafood,38,20,99,Supplier A,2025-10-30,In Stock,82.74,3144.12
+105,Select Ground Beef,Meat & Seafood,147,28,196,Supplier D,2025-12-01,In Stock,237.61,34928.67
+106,Select Ground Beef 500g,Meat & Seafood,320,47,96,Supplier B,2025-10-01,In Stock,462.34,147948.8
+107,Premium Ground Beef 2L,Meat & Seafood,136,19,143,Supplier A,2025-09-18,In Stock,116.28,15814.08
+108,Value Ground Beef 1kg,Meat & Seafood,471,28,151,Supplier D,2025-10-23,In Stock,299.55,141088.05
+109,Fresh Ground Beef 1kg,Meat & Seafood,256,44,157,Supplier D,2025-12-06,In Stock,351.37,89950.72
+110,Premium Ground Beef,Meat & Seafood,165,48,80,Supplier C,2025-09-25,In Stock,24.73,4080.45
+111,Value Salmon,Meat & Seafood,391,27,141,Supplier A,2025-10-09,In Stock,295.63,115591.33
+112,Fresh Salmon 2L,Meat & Seafood,92,47,126,Supplier D,2025-10-30,In Stock,327.5,30130.0
+113,Premium Salmon 1L,Meat & Seafood,343,16,90,Supplier B,2025-11-03,In Stock,177.24,60793.32
+114,Select Shrimp 1L,Meat & Seafood,416,45,57,Supplier A,2025-09-23,In Stock,147.67,61430.72
+115,Premium Shrimp 2kg,Meat & Seafood,395,35,80,Supplier A,2025-11-30,In Stock,129.94,51326.3
+116,Fresh Shrimp 500ml,Meat & Seafood,318,41,180,Supplier D,2025-09-17,In Stock,31.83,10121.94
+117,Value Shrimp 1kg,Meat & Seafood,224,41,191,Supplier A,2025-09-14,In Stock,276.86,62016.64
+118,Select Shrimp,Meat & Seafood,159,45,136,Supplier A,2025-09-26,In Stock,400.66,63704.94
+119,Fresh Shrimp Medium,Meat & Seafood,58,39,168,Supplier A,2025-09-20,In Stock,116.23,6741.34
+120,Select Pork Chops 1kg,Meat & Seafood,427,40,136,Supplier D,2025-10-18,In Stock,256.89,109692.03
+121,Fresh Pork Chops 2L,Meat & Seafood,306,42,103,Supplier B,2025-09-23,In Stock,76.6,23439.6
+122,Organic Pork Chops 500ml,Meat & Seafood,136,10,190,Supplier C,2025-09-17,In Stock,173.24,23560.64
+123,Classic Pork Chops,Meat & Seafood,443,19,129,Supplier D,2025-09-24,In Stock,292.06,129382.58
+124,Fresh Pork Chops 2kg,Meat & Seafood,193,39,129,Supplier C,2025-09-18,In Stock,169.56,32725.08
+125,Select Pork Chops 500g,Meat & Seafood,397,36,131,Supplier A,2025-11-24,In Stock,288.04,114351.88
+126,Fresh Turkey 500ml,Meat & Seafood,420,19,190,Supplier D,2025-11-13,In Stock,196.11,82366.2
+127,Value Turkey 2L,Meat & Seafood,51,38,70,Supplier A,2025-10-15,In Stock,482.85,24625.35
+128,Fresh Turkey Small,Meat & Seafood,335,19,65,Supplier A,2025-12-04,In Stock,362.61,121474.35
+129,Classic Turkey 1kg,Meat & Seafood,332,15,80,Supplier C,2025-10-20,In Stock,172.59,57299.88
+130,Fresh Turkey 2kg,Meat & Seafood,249,44,109,Supplier A,2025-10-27,In Stock,315.27,78502.23
+131,Premium Turkey 500g,Meat & Seafood,116,15,194,Supplier D,2025-10-25,In Stock,317.42,36820.72
+132,Classic Turkey Medium,Meat & Seafood,462,11,116,Supplier A,2025-11-21,In Stock,224.62,103774.44
+133,Classic Turkey Small,Meat & Seafood,74,25,170,Supplier D,2025-11-30,In Stock,150.22,11116.28
+134,Classic Tuna Large,Meat & Seafood,445,34,56,Supplier B,2025-12-03,In Stock,89.14,39667.3
+135,Best Tuna Large,Meat & Seafood,235,26,100,Supplier A,2025-09-14,In Stock,119.93,28183.55
+136,Organic Tuna 2L,Meat & Seafood,176,47,115,Supplier C,2025-11-20,In Stock,83.2,14643.2
+137,Select Tuna 1kg,Meat & Seafood,196,40,124,Supplier A,2025-09-14,In Stock,231.13,45301.48
+138,Fresh Tuna,Meat & Seafood,358,28,75,Supplier A,2025-10-28,In Stock,182.68,65399.44
+139,Organic Tuna Small,Meat & Seafood,381,13,65,Supplier D,2025-09-17,In Stock,285.13,108634.53
+140,Classic Tuna 500g,Meat & Seafood,325,22,132,Supplier C,2025-11-23,In Stock,305.5,99287.5
+141,Select Tuna Medium,Meat & Seafood,158,38,167,Supplier A,2025-10-22,In Stock,452.18,71444.44
+142,Select Crab Large,Meat & Seafood,382,36,156,Supplier B,2025-12-03,In Stock,49.62,18954.84
+143,Value Crab 2L,Meat & Seafood,256,27,58,Supplier B,2025-11-20,In Stock,438.85,112345.6
+144,Classic Crab 1L,Meat & Seafood,445,31,114,Supplier A,2025-11-11,In Stock,483.86,215317.7
+145,Premium Crab Large,Meat & Seafood,346,35,130,Supplier C,2025-11-30,In Stock,378.3,130891.8
+146,Classic Crab 500ml,Meat & Seafood,232,33,99,Supplier C,2025-09-29,In Stock,11.89,2758.48
+147,Classic White Bread 2kg,Bakery,12,49,121,Supplier C,2025-11-25,Low Stock,58.63,703.56
+148,Value White Bread Medium,Bakery,358,29,174,Supplier D,2025-12-03,In Stock,319.52,114388.16
+149,Value White Bread Small,Bakery,252,17,136,Supplier A,2025-10-19,In Stock,473.4,119296.8
+150,Best White Bread Large,Bakery,486,44,173,Supplier D,2025-09-19,In Stock,197.38,95926.68
+151,Select White Bread Large,Bakery,426,41,150,Supplier D,2025-10-17,In Stock,443.28,188837.28
+152,Premium White Bread 2kg,Bakery,120,33,84,Supplier A,2025-11-30,In Stock,112.55,13506.0
+153,Select Whole Wheat Bread 2kg,Bakery,495,17,122,Supplier D,2025-11-13,In Stock,34.97,17310.15
+154,Select Whole Wheat Bread 500g,Bakery,10,13,157,Supplier C,2025-11-10,Low Stock,322.64,3226.4
+155,Value Whole Wheat Bread,Bakery,283,23,143,Supplier B,2025-11-26,In Stock,106.58,30162.14
+156,Organic Whole Wheat Bread Large,Bakery,141,19,178,Supplier B,2025-11-12,In Stock,395.38,55748.58
+157,Organic Whole Wheat Bread Large,Bakery,67,10,175,Supplier C,2025-12-02,In Stock,59.41,3980.47
+158,Best Whole Wheat Bread 2kg,Bakery,64,36,106,Supplier A,2025-10-03,In Stock,12.81,819.84
+159,Fresh Whole Wheat Bread 1L,Bakery,55,38,92,Supplier B,2025-11-07,In Stock,390.12,21456.6
+160,Select Croissant 2L,Bakery,15,13,131,Supplier D,2025-10-31,In Stock,154.31,2314.65
+161,Fresh Croissant Medium,Bakery,37,15,63,Supplier C,2025-09-27,In Stock,247.68,9164.16
+162,Value Croissant Medium,Bakery,299,45,53,Supplier C,2025-12-11,In Stock,67.46,20170.54
+163,Best Bagel 1kg,Bakery,50,17,133,Supplier B,2025-11-04,In Stock,229.59,11479.5
+164,Fresh Bagel 500g,Bakery,204,36,144,Supplier A,2025-10-17,In Stock,209.84,42807.36
+165,Fresh Bagel 2kg,Bakery,78,40,69,Supplier A,2025-12-04,In Stock,334.23,26069.94
+166,Classic Bagel Medium,Bakery,378,33,104,Supplier B,2025-09-26,In Stock,51.15,19334.7
+167,Premium Bagel,Bakery,343,17,159,Supplier D,2025-09-28,In Stock,478.53,164135.79
+168,Classic Bagel 500ml,Bakery,495,28,135,Supplier C,2025-11-26,In Stock,434.71,215181.45
+169,Premium Bagel,Bakery,246,24,115,Supplier A,2025-11-20,In Stock,256.17,63017.82
+170,Organic Muffin Medium,Bakery,413,37,137,Supplier A,2025-09-22,In Stock,382.49,157968.37
+171,Select Muffin 1kg,Bakery,390,29,149,Supplier C,2025-10-22,In Stock,19.33,7538.7
+172,Premium Muffin Large,Bakery,205,14,88,Supplier B,2025-09-17,In Stock,435.58,89293.9
+173,Premium Muffin 2L,Bakery,174,20,99,Supplier C,2025-09-30,In Stock,111.49,19399.26
+174,Select Muffin 2kg,Bakery,43,13,178,Supplier B,2025-10-27,In Stock,389.53,16749.79
+175,Classic Muffin,Bakery,226,37,110,Supplier D,2025-10-08,In Stock,29.63,6696.38
+176,Fresh Muffin 500ml,Bakery,58,32,138,Supplier D,2025-12-03,In Stock,140.22,8132.76
+177,Select Donut,Bakery,23,24,65,Supplier D,2025-11-14,Low Stock,245.88,5655.24
+178,Premium Donut Small,Bakery,392,18,156,Supplier C,2025-11-19,In Stock,106.19,41626.48
+179,Organic Donut Medium,Bakery,89,18,86,Supplier D,2025-09-30,In Stock,8.83,785.87
+180,Select Donut 500g,Bakery,412,32,92,Supplier A,2025-10-16,In Stock,252.63,104083.56
+181,Classic Donut Small,Bakery,39,30,153,Supplier D,2025-11-19,In Stock,220.93,8616.27
+182,Select Cake 500ml,Bakery,494,30,71,Supplier B,2025-09-26,In Stock,148.31,73265.14
+183,Fresh Cake 2kg,Bakery,124,37,116,Supplier D,2025-10-10,In Stock,48.62,6028.88
+184,Premium Cake 500ml,Bakery,113,31,59,Supplier B,2025-12-07,In Stock,435.91,49257.83
+185,Best Cake Medium,Bakery,397,32,64,Supplier C,2025-11-30,In Stock,267.65,106257.05
+186,Value Cake Medium,Bakery,308,19,189,Supplier A,2025-12-07,In Stock,77.49,23866.92
+187,Classic Cake 1L,Bakery,296,38,168,Supplier C,2025-09-27,In Stock,234.66,69459.36
+188,Fresh Cookies Medium,Bakery,407,27,193,Supplier A,2025-10-14,In Stock,237.12,96507.84
+189,Best Cookies Medium,Bakery,29,33,51,Supplier C,2025-10-26,Low Stock,158.65,4600.85
+190,Select Cookies Medium,Bakery,236,47,139,Supplier A,2025-09-28,In Stock,309.43,73025.48
+191,Classic Cookies,Bakery,243,42,172,Supplier B,2025-11-14,In Stock,327.66,79621.38
+192,Premium Water 2kg,Beverages,330,21,89,Supplier A,2025-11-01,In Stock,491.28,162122.4
+193,Select Water 1L,Beverages,312,20,88,Supplier C,2025-09-16,In Stock,495.54,154608.48
+194,Organic Water 500ml,Beverages,306,13,87,Supplier C,2025-09-19,In Stock,207.34,63446.04
+195,Organic Water Medium,Beverages,129,48,123,Supplier B,2025-10-30,In Stock,281.19,36273.51
+196,Premium Water,Beverages,158,35,122,Supplier B,2025-09-30,In Stock,333.49,52691.42
+197,Select Water Medium,Beverages,405,31,80,Supplier B,2025-10-08,In Stock,158.24,64087.2
+198,Select Soda 500ml,Beverages,158,21,116,Supplier B,2025-11-18,In Stock,256.7,40558.6
+199,Classic Soda 1L,Beverages,79,14,146,Supplier C,2025-11-26,In Stock,100.04,7903.16
+200,Best Soda 2L,Beverages,19,31,191,Supplier B,2025-11-21,Low Stock,418.38,7949.22
+201,Value Juice Large,Beverages,319,20,79,Supplier D,2025-10-19,In Stock,94.52,30151.88
+202,Fresh Juice 2kg,Beverages,227,49,168,Supplier C,2025-11-18,In Stock,339.8,77134.6
+203,Value Juice 2L,Beverages,401,40,166,Supplier B,2025-11-28,In Stock,123.39,49479.39
+204,Select Juice,Beverages,144,34,78,Supplier D,2025-10-26,In Stock,492.3,70891.2
+205,Classic Juice 500g,Beverages,128,13,140,Supplier D,2025-12-07,In Stock,401.62,51407.36
+206,Best Juice Medium,Beverages,63,28,68,Supplier A,2025-12-11,In Stock,357.14,22499.82
+207,Fresh Coffee 2L,Beverages,484,24,124,Supplier D,2025-12-04,In Stock,77.94,37722.96
+208,Premium Coffee 500ml,Beverages,120,34,190,Supplier A,2025-10-10,In Stock,31.36,3763.2
+209,Value Coffee Small,Beverages,365,31,173,Supplier B,2025-09-19,In Stock,162.75,59403.75
+210,Premium Coffee 1kg,Beverages,425,18,106,Supplier D,2025-10-15,In Stock,459.11,195121.75
+211,Best Coffee Small,Beverages,110,19,60,Supplier D,2025-09-20,In Stock,453.4,49874.0
+212,Value Tea 1kg,Beverages,327,49,68,Supplier D,2025-09-19,In Stock,65.31,21356.37
+213,Premium Tea 1L,Beverages,263,46,143,Supplier B,2025-10-24,In Stock,300.39,79002.57
+214,Organic Tea 500ml,Beverages,292,36,141,Supplier B,2025-11-14,In Stock,5.77,1684.84
+215,Best Tea 2kg,Beverages,259,42,63,Supplier A,2025-11-16,In Stock,38.5,9971.5
+216,Classic Tea 1L,Beverages,191,26,150,Supplier A,2025-11-04,In Stock,26.55,5071.05
+217,Organic Energy Drink 500g,Beverages,395,47,78,Supplier C,2025-09-23,In Stock,367.81,145284.95
+218,Premium Energy Drink 2kg,Beverages,89,39,64,Supplier D,2025-10-12,In Stock,275.28,24499.92
+219,Classic Energy Drink Large,Beverages,234,12,124,Supplier C,2025-09-16,In Stock,36.23,8477.82
+220,Classic Sports Drink 500g,Beverages,158,42,170,Supplier D,2025-11-12,In Stock,443.47,70068.26
+221,Fresh Sports Drink 1kg,Beverages,146,32,155,Supplier A,2025-10-24,In Stock,23.13,3376.98
+222,Organic Sports Drink Medium,Beverages,204,38,75,Supplier D,2025-10-31,In Stock,400.67,81736.68
+223,Fresh Beer 1L,Beverages,136,15,108,Supplier D,2025-11-06,In Stock,186.84,25410.24
+224,Fresh Beer,Beverages,150,30,127,Supplier A,2025-11-28,In Stock,497.57,74635.5
+225,Organic Beer 1kg,Beverages,218,20,85,Supplier D,2025-09-20,In Stock,156.72,34164.96
+226,Fresh Beer Small,Beverages,314,37,94,Supplier C,2025-10-01,In Stock,364.77,114537.78
+227,Select Wine 500ml,Beverages,347,20,93,Supplier A,2025-09-24,In Stock,184.84,64139.48
+228,Classic Wine,Beverages,64,14,111,Supplier B,2025-11-21,In Stock,340.65,21801.6
+229,Organic Wine 500ml,Beverages,78,38,200,Supplier C,2025-10-01,In Stock,474.99,37049.22
+230,Classic Chips Medium,Snacks,203,30,101,Supplier C,2025-12-11,In Stock,289.09,58685.27
+231,Premium Chips Small,Snacks,198,45,127,Supplier A,2025-11-24,In Stock,369.16,73093.68
+232,Classic Chips 1kg,Snacks,313,28,196,Supplier D,2025-11-24,In Stock,353.5,110645.5
+233,Premium Chips Large,Snacks,460,38,171,Supplier A,2025-10-02,In Stock,427.15,196489.0
+234,Select Chips 2kg,Snacks,148,29,96,Supplier B,2025-10-16,In Stock,356.22,52720.56
+235,Classic Chips 2kg,Snacks,102,18,127,Supplier B,2025-10-20,In Stock,256.83,26196.66
+236,Organic Crackers 2L,Snacks,282,18,76,Supplier A,2025-09-25,In Stock,288.28,81294.96
+237,Organic Crackers 500ml,Snacks,269,36,193,Supplier D,2025-11-20,In Stock,499.8,134446.2
+238,Premium Crackers Large,Snacks,230,39,53,Supplier C,2025-11-06,In Stock,486.33,111855.9
+239,Select Nuts,Snacks,221,42,89,Supplier A,2025-09-23,In Stock,95.07,21010.47
+240,Best Nuts Large,Snacks,478,24,153,Supplier C,2025-12-09,In Stock,155.54,74348.12
+241,Organic Nuts Medium,Snacks,282,27,121,Supplier B,2025-12-07,In Stock,129.05,36392.1
+242,Best Nuts 2L,Snacks,303,47,179,Supplier B,2025-11-14,In Stock,51.25,15528.75
+243,Select Nuts,Snacks,431,46,72,Supplier A,2025-09-19,In Stock,361.71,155897.01
+244,Premium Nuts Small,Snacks,135,23,96,Supplier D,2025-11-28,In Stock,474.53,64061.55
+245,Select Nuts Small,Snacks,148,29,182,Supplier D,2025-12-05,In Stock,251.53,37226.44
+246,Fresh Candy 1kg,Snacks,80,38,77,Supplier D,2025-09-24,In Stock,229.5,18360.0
+247,Fresh Candy 500g,Snacks,441,30,190,Supplier C,2025-11-10,In Stock,173.4,76469.4
+248,Value Candy 2kg,Snacks,123,39,50,Supplier A,2025-11-03,In Stock,259.92,31970.16
+249,Fresh Candy 500g,Snacks,484,34,97,Supplier D,2025-11-01,In Stock,74.73,36169.32
+250,Classic Candy Large,Snacks,369,30,117,Supplier B,2025-10-20,In Stock,407.67,150430.23
+251,Fresh Candy 2L,Snacks,254,11,56,Supplier A,2025-09-17,In Stock,236.07,59961.78
+252,Best Candy 1L,Snacks,180,13,164,Supplier A,2025-09-19,In Stock,483.51,87031.8
+253,Fresh Candy,Snacks,240,28,143,Supplier A,2025-11-23,In Stock,441.76,106022.4
+254,Value Chocolate 1kg,Snacks,187,12,57,Supplier D,2025-09-17,In Stock,365.12,68277.44
+255,Best Chocolate 2L,Snacks,37,34,102,Supplier D,2025-11-04,In Stock,101.35,3749.95
+256,Organic Chocolate,Snacks,499,16,181,Supplier D,2025-12-06,In Stock,341.8,170558.2
+257,Classic Chocolate 2kg,Snacks,73,22,91,Supplier D,2025-11-08,In Stock,281.13,20522.49
+258,Premium Chocolate Small,Snacks,411,40,90,Supplier D,2025-10-31,In Stock,24.26,9970.86
+259,Best Chocolate 2L,Snacks,163,20,75,Supplier D,2025-09-23,In Stock,74.19,12092.97
+260,Classic Popcorn 1kg,Snacks,260,44,182,Supplier D,2025-11-02,In Stock,298.89,77711.4
+261,Organic Popcorn 1L,Snacks,344,17,107,Supplier D,2025-10-11,In Stock,408.8,140627.2
+262,Organic Popcorn Small,Snacks,335,47,177,Supplier B,2025-12-11,In Stock,300.47,100657.45
+263,Best Popcorn 1L,Snacks,317,34,141,Supplier B,2025-12-03,In Stock,89.4,28339.8
+264,Premium Popcorn,Snacks,9,38,82,Supplier C,2025-09-22,Low Stock,474.36,4269.24
+265,Value Popcorn 500ml,Snacks,396,49,103,Supplier D,2025-09-17,In Stock,346.8,137332.8
+266,Select Popcorn Large,Snacks,339,40,86,Supplier D,2025-11-04,In Stock,261.75,88733.25
+267,Value Popcorn 1L,Snacks,181,26,143,Supplier D,2025-10-29,In Stock,456.5,82626.5
+268,Organic Pretzels 2L,Snacks,152,28,61,Supplier B,2025-10-16,In Stock,152.76,23219.52
+269,Organic Pretzels 1L,Snacks,407,27,103,Supplier C,2025-10-31,In Stock,177.66,72307.62
+270,Best Pretzels 2L,Snacks,419,32,199,Supplier B,2025-09-26,In Stock,192.95,80846.05
+271,Premium Pretzels 1kg,Snacks,473,38,136,Supplier C,2025-10-17,In Stock,477.88,226037.24
+272,Value Trail Mix 2L,Snacks,139,18,173,Supplier A,2025-09-27,In Stock,139.21,19350.19
+273,Select Trail Mix,Snacks,463,43,183,Supplier B,2025-10-20,In Stock,123.44,57152.72
+274,Premium Trail Mix Medium,Snacks,51,18,152,Supplier A,2025-10-05,In Stock,209.58,10688.58
+275,Value Trail Mix 500ml,Snacks,243,40,170,Supplier B,2025-11-20,In Stock,328.18,79747.74
+276,Organic Frozen Pizza Small,Frozen Foods,293,24,182,Supplier A,2025-10-17,In Stock,454.43,133147.99
+277,Fresh Frozen Pizza Large,Frozen Foods,428,35,179,Supplier D,2025-12-06,In Stock,467.29,200000.12
+278,Select Frozen Pizza 1kg,Frozen Foods,290,48,196,Supplier A,2025-10-02,In Stock,438.99,127307.1
+279,Organic Frozen Pizza 1L,Frozen Foods,252,18,182,Supplier D,2025-12-08,In Stock,494.6,124639.2
+280,Value Frozen Pizza Medium,Frozen Foods,331,26,134,Supplier B,2025-12-04,In Stock,168.69,55836.39
+281,Organic Ice Cream 1kg,Frozen Foods,89,49,124,Supplier D,2025-10-15,In Stock,286.05,25458.45
+282,Best Ice Cream 2kg,Frozen Foods,94,18,96,Supplier D,2025-10-30,In Stock,47.94,4506.36
+283,Value Ice Cream Small,Frozen Foods,385,27,160,Supplier C,2025-10-27,In Stock,134.09,51624.65
+284,Best Ice Cream,Frozen Foods,354,25,134,Supplier A,2025-11-03,In Stock,10.66,3773.64
+285,Fresh Ice Cream 1kg,Frozen Foods,472,29,85,Supplier A,2025-11-02,In Stock,84.06,39676.32
+286,Organic Ice Cream,Frozen Foods,244,19,74,Supplier D,2025-10-08,In Stock,114.32,27894.08
+287,Organic Ice Cream 500ml,Frozen Foods,387,44,50,Supplier B,2025-12-03,In Stock,352.46,136402.02
+288,Select Ice Cream,Frozen Foods,228,43,175,Supplier C,2025-10-11,In Stock,437.2,99681.6
+289,Premium Frozen Vegetables Small,Frozen Foods,103,46,141,Supplier B,2025-10-30,In Stock,415.24,42769.72
+290,Organic Frozen Vegetables 2L,Frozen Foods,367,47,122,Supplier D,2025-11-18,In Stock,223.71,82101.57
+291,Best Frozen Vegetables 1L,Frozen Foods,262,36,98,Supplier D,2025-09-25,In Stock,405.3,106188.6
+292,Premium Frozen Vegetables 2L,Frozen Foods,370,11,154,Supplier D,2025-09-30,In Stock,233.88,86535.6
+293,Classic Frozen Vegetables Small,Frozen Foods,23,37,119,Supplier C,2025-09-30,Low Stock,374.17,8605.91
+294,Best Frozen Vegetables Small,Frozen Foods,478,40,110,Supplier A,2025-11-15,In Stock,467.62,223522.36
+295,Fresh Frozen Vegetables Large,Frozen Foods,500,36,167,Supplier C,2025-10-16,In Stock,385.64,192820.0
+296,Classic Frozen Chicken 500ml,Frozen Foods,338,44,105,Supplier B,2025-10-29,In Stock,190.94,64537.72
+297,Premium Frozen Chicken Large,Frozen Foods,65,24,113,Supplier A,2025-10-10,In Stock,496.46,32269.9
+298,Organic Frozen Chicken 1L,Frozen Foods,272,34,113,Supplier B,2025-10-23,In Stock,338.38,92039.36
+299,Fresh Frozen Chicken 2kg,Frozen Foods,448,17,119,Supplier A,2025-09-16,In Stock,81.79,36641.92
+300,Best Frozen Chicken Small,Frozen Foods,304,12,87,Supplier D,2025-12-02,In Stock,124.13,37735.52
+301,Select Frozen Chicken Small,Frozen Foods,224,24,105,Supplier B,2025-10-31,In Stock,126.14,28255.36
+302,Best Frozen Fish 1kg,Frozen Foods,294,30,99,Supplier C,2025-10-17,In Stock,120.91,35547.54
+303,Organic Frozen Fish Large,Frozen Foods,211,29,90,Supplier C,2025-10-11,In Stock,492.92,104006.12
+304,Best Frozen Fish,Frozen Foods,320,37,80,Supplier D,2025-09-16,In Stock,440.46,140947.2
+305,Organic Frozen Fish 500ml,Frozen Foods,213,36,188,Supplier B,2025-09-24,In Stock,393.97,83915.61
+306,Value Shampoo 2L,Personal Care,153,19,145,Supplier D,2025-12-08,In Stock,239.39,36626.67
+307,Best Shampoo 500ml,Personal Care,68,34,177,Supplier B,2025-10-14,In Stock,484.05,32915.4
+308,Value Shampoo 2kg,Personal Care,433,33,69,Supplier A,2025-10-12,In Stock,325.12,140776.96
+309,Select Shampoo 500g,Personal Care,309,48,125,Supplier A,2025-10-26,In Stock,30.51,9427.59
+310,Value Shampoo,Personal Care,245,23,64,Supplier C,2025-10-19,In Stock,363.53,89064.85
+311,Premium Shampoo 500g,Personal Care,60,40,74,Supplier B,2025-09-17,In Stock,468.89,28133.4
+312,Value Soap 500ml,Personal Care,397,28,101,Supplier D,2025-09-14,In Stock,457.99,181822.03
+313,Best Soap 2kg,Personal Care,451,41,133,Supplier D,2025-11-25,In Stock,157.67,71109.17
+314,Classic Soap 1L,Personal Care,104,33,132,Supplier C,2025-10-08,In Stock,382.01,39729.04
+315,Premium Soap,Personal Care,8,26,161,Supplier D,2025-11-29,Low Stock,432.72,3461.76
+316,Value Soap 500g,Personal Care,426,25,185,Supplier D,2025-11-09,In Stock,168.28,71687.28
+317,Select Soap 2kg,Personal Care,494,41,141,Supplier D,2025-11-21,In Stock,132.38,65395.72
+318,Select Soap 2kg,Personal Care,250,21,152,Supplier A,2025-10-28,In Stock,88.79,22197.5
+319,Premium Soap Medium,Personal Care,391,10,189,Supplier D,2025-11-09,In Stock,472.87,184892.17
+320,Value Toothpaste Medium,Personal Care,258,39,122,Supplier C,2025-09-14,In Stock,355.05,91602.9
+321,Best Toothpaste,Personal Care,8,10,54,Supplier D,2025-11-23,Low Stock,456.81,3654.48
+322,Premium Toothpaste 2L,Personal Care,146,11,112,Supplier D,2025-10-08,In Stock,362.49,52923.54
+323,Premium Toothpaste Medium,Personal Care,317,43,127,Supplier C,2025-11-28,In Stock,264.57,83868.69
+324,Organic Toothpaste 500ml,Personal Care,235,46,194,Supplier B,2025-12-07,In Stock,44.11,10365.85
+325,Organic Toothpaste Medium,Personal Care,388,12,143,Supplier A,2025-12-11,In Stock,328.6,127496.8
+326,Fresh Toothpaste 500ml,Personal Care,4,20,71,Supplier A,2025-09-29,Low Stock,278.59,1114.36
+327,Classic Toothpaste 500ml,Personal Care,500,16,199,Supplier A,2025-11-05,In Stock,324.23,162115.0
+328,Classic Deodorant,Personal Care,38,27,98,Supplier A,2025-10-18,In Stock,240.37,9134.06
+329,Classic Deodorant 2kg,Personal Care,73,35,190,Supplier A,2025-12-11,In Stock,12.75,930.75
+330,Value Deodorant,Personal Care,199,44,76,Supplier C,2025-10-17,In Stock,124.03,24681.97
+331,Classic Deodorant Large,Personal Care,40,42,145,Supplier C,2025-10-12,Low Stock,396.3,15852.0
+332,Fresh Razor 500g,Personal Care,393,49,116,Supplier D,2025-11-12,In Stock,420.14,165115.02
+333,Premium Razor 1kg,Personal Care,116,32,181,Supplier D,2025-11-28,In Stock,392.86,45571.76
+334,Value Razor,Personal Care,316,28,192,Supplier B,2025-09-29,In Stock,332.03,104921.48
+335,Organic Lotion Large,Personal Care,78,34,119,Supplier C,2025-11-16,In Stock,193.1,15061.8
+336,Premium Lotion Medium,Personal Care,184,27,130,Supplier A,2025-11-17,In Stock,7.57,1392.88
+337,Premium Lotion Large,Personal Care,262,36,100,Supplier A,2025-09-25,In Stock,218.33,57202.46
+338,Organic Face Wash 2L,Personal Care,166,34,118,Supplier A,2025-11-19,In Stock,51.07,8477.62
+339,Fresh Face Wash 500ml,Personal Care,286,25,67,Supplier B,2025-12-08,In Stock,390.69,111737.34
+340,Value Face Wash Large,Personal Care,74,14,151,Supplier B,2025-11-02,In Stock,138.11,10220.14
+341,Fresh Detergent 1kg,Household,128,25,148,Supplier D,2025-09-24,In Stock,244.69,31320.32
+342,Best Detergent 500g,Household,3,35,90,Supplier C,2025-09-25,Low Stock,231.64,694.92
+343,Fresh Detergent 2kg,Household,421,48,122,Supplier B,2025-11-18,In Stock,222.91,93845.11
+344,Organic Detergent,Household,160,21,143,Supplier D,2025-10-25,In Stock,473.9,75824.0
+345,Organic Detergent 1L,Household,166,34,175,Supplier C,2025-12-08,In Stock,484.04,80350.64
+346,Premium Paper Towels,Household,92,45,91,Supplier A,2025-11-17,In Stock,103.9,9558.8
+347,Select Paper Towels 500g,Household,354,14,109,Supplier D,2025-10-25,In Stock,222.04,78602.16
+348,Value Paper Towels 1kg,Household,366,37,106,Supplier D,2025-11-12,In Stock,124.8,45676.8
+349,Fresh Paper Towels,Household,259,36,60,Supplier A,2025-10-16,In Stock,242.22,62734.98
+350,Select Paper Towels 2L,Household,55,25,111,Supplier C,2025-10-30,In Stock,298.94,16441.7
+351,Best Trash Bags Small,Household,331,35,184,Supplier C,2025-12-09,In Stock,283.79,93934.49
+352,Premium Trash Bags Small,Household,382,43,127,Supplier B,2025-12-06,In Stock,53.81,20555.42
+353,Organic Trash Bags 500ml,Household,353,42,85,Supplier B,2025-11-30,In Stock,234.22,82679.66
+354,Premium Trash Bags 1L,Household,492,15,184,Supplier A,2025-09-19,In Stock,56.75,27921.0
+355,Organic Trash Bags 1kg,Household,266,40,57,Supplier C,2025-10-04,In Stock,174.82,46502.12
+356,Premium Trash Bags 1L,Household,34,29,173,Supplier A,2025-11-25,In Stock,362.39,12321.26
+357,Premium Trash Bags 2kg,Household,84,25,117,Supplier B,2025-12-09,In Stock,325.75,27363.0
+358,Value Trash Bags 2kg,Household,118,35,136,Supplier B,2025-10-27,In Stock,282.13,33291.34
+359,Select Batteries 500ml,Household,452,22,184,Supplier D,2025-11-29,In Stock,200.81,90766.12
+360,Fresh Batteries 500ml,Household,142,14,200,Supplier A,2025-10-18,In Stock,7.2,1022.4
+361,Value Batteries 2kg,Household,134,41,173,Supplier C,2025-10-04,In Stock,166.36,22292.24
+362,Fresh Batteries,Household,180,39,52,Supplier B,2025-09-23,In Stock,199.31,35875.8
+363,Best Batteries,Household,60,25,111,Supplier C,2025-10-31,In Stock,46.95,2817.0
+364,Value Batteries 2kg,Household,214,48,175,Supplier B,2025-10-26,In Stock,348.25,74525.5
+365,Fresh Batteries 500ml,Household,355,21,51,Supplier B,2025-11-05,In Stock,96.95,34417.25
+366,Organic Batteries Large,Household,317,13,137,Supplier C,2025-09-30,In Stock,97.61,30942.37
+367,Value Light Bulbs 500g,Household,258,41,107,Supplier D,2025-11-20,In Stock,408.53,105400.74
+368,Fresh Light Bulbs 1L,Household,15,24,154,Supplier C,2025-11-04,Low Stock,246.91,3703.65
+369,Organic Light Bulbs 500g,Household,234,46,177,Supplier D,2025-11-30,In Stock,271.12,63442.08
+370,Best Light Bulbs Medium,Household,278,33,158,Supplier A,2025-10-12,In Stock,288.49,80200.22
+371,Best Light Bulbs 500g,Household,424,25,82,Supplier C,2025-12-12,In Stock,494.94,209854.56
+372,Fresh Light Bulbs 1kg,Household,224,17,167,Supplier B,2025-09-20,In Stock,177.55,39771.2
+373,Best Cleaning Spray 2kg,Household,219,20,184,Supplier B,2025-11-21,In Stock,431.22,94437.18
+374,Classic Cleaning Spray 500g,Household,272,27,193,Supplier B,2025-12-02,In Stock,403.69,109803.68
+375,Select Cleaning Spray 1kg,Household,439,42,66,Supplier A,2025-11-23,In Stock,148.22,65068.58
+376,Classic Cleaning Spray 500ml,Household,443,18,75,Supplier B,2025-11-12,In Stock,459.79,203686.97
+377,Value Cleaning Spray 2kg,Household,346,35,122,Supplier D,2025-10-28,In Stock,415.1,143624.6
+378,Best Cleaning Spray 1kg,Household,38,50,140,Supplier A,2025-11-22,Low Stock,315.77,11999.26
+379,Best Cleaning Spray 1kg,Household,232,41,187,Supplier C,2025-10-20,In Stock,348.88,80940.16
+380,Premium Cleaning Spray Medium,Household,340,32,134,Supplier A,2025-11-22,In Stock,366.81,124715.4
+381,Value USB Cable 500ml,Electronics,165,28,57,Supplier C,2025-10-27,In Stock,413.3,68194.5
+382,Best USB Cable Large,Electronics,175,13,113,Supplier A,2025-10-04,In Stock,285.24,49917.0
+383,Select USB Cable 1L,Electronics,80,38,157,Supplier D,2025-10-28,In Stock,13.06,1044.8
+384,Fresh USB Cable 500g,Electronics,451,29,117,Supplier B,2025-11-28,In Stock,497.87,224539.37
+385,Premium USB Cable 2kg,Electronics,462,20,179,Supplier A,2025-11-21,In Stock,128.94,59570.28
+386,Select USB Cable 1kg,Electronics,219,15,86,Supplier A,2025-09-16,In Stock,364.36,79794.84
+387,Fresh Phone Case Medium,Electronics,348,38,68,Supplier A,2025-10-06,In Stock,70.69,24600.12
+388,Select Phone Case 2kg,Electronics,216,18,147,Supplier D,2025-10-29,In Stock,409.47,88445.52
+389,Value Phone Case 500ml,Electronics,52,30,73,Supplier C,2025-10-11,In Stock,49.22,2559.44
+390,Value Phone Case 500ml,Electronics,68,19,175,Supplier A,2025-11-16,In Stock,387.86,26374.48
+391,Premium Headphones,Electronics,369,23,114,Supplier B,2025-11-10,In Stock,326.76,120574.44
+392,Best Headphones 1L,Electronics,51,18,77,Supplier A,2025-12-06,In Stock,430.68,21964.68
+393,Select Headphones 500ml,Electronics,405,18,153,Supplier B,2025-10-28,In Stock,179.01,72499.05
+394,Select Headphones Medium,Electronics,369,48,66,Supplier C,2025-10-13,In Stock,127.84,47172.96
+395,Classic Headphones 1kg,Electronics,96,35,187,Supplier C,2025-10-08,In Stock,106.7,10243.2
+396,Classic Headphones 500g,Electronics,255,50,116,Supplier A,2025-09-21,In Stock,249.97,63742.35
+397,Premium Headphones 2kg,Electronics,440,46,194,Supplier D,2025-10-26,In Stock,467.29,205607.6
+398,Select Charger Large,Electronics,394,14,132,Supplier A,2025-09-20,In Stock,382.55,150724.7
+399,Premium Charger Small,Electronics,30,35,87,Supplier C,2025-10-01,Low Stock,134.78,4043.4
+400,Classic Charger 500ml,Electronics,327,44,183,Supplier B,2025-11-05,In Stock,214.67,70197.09
+401,Premium Charger 1kg,Electronics,498,19,101,Supplier C,2025-11-08,In Stock,44.12,21971.76
+402,Best Charger Medium,Electronics,488,25,198,Supplier A,2025-10-29,In Stock,158.53,77362.64
+403,Premium Charger 500ml,Electronics,28,29,190,Supplier B,2025-10-10,Low Stock,62.41,1747.48
+404,Premium Charger Large,Electronics,487,32,117,Supplier C,2025-11-30,In Stock,352.24,171540.88
+405,Value Mouse Pad 1kg,Electronics,460,11,189,Supplier C,2025-11-16,In Stock,367.8,169188.0
+406,Organic Mouse Pad 2L,Electronics,295,50,168,Supplier A,2025-12-03,In Stock,36.62,10802.9
+407,Fresh Mouse Pad 2L,Electronics,290,20,100,Supplier C,2025-10-01,In Stock,183.26,53145.4
+408,Organic Mouse Pad Medium,Electronics,59,24,80,Supplier A,2025-10-30,In Stock,447.66,26411.94
+409,Classic Mouse Pad Small,Electronics,196,19,185,Supplier B,2025-11-14,In Stock,126.05,24705.8
+410,Classic Keyboard 500ml,Electronics,468,30,104,Supplier C,2025-11-06,In Stock,116.14,54353.52
+411,Best Keyboard 2kg,Electronics,26,21,52,Supplier B,2025-11-24,In Stock,64.1,1666.6
+412,Premium Keyboard 500ml,Electronics,144,29,139,Supplier C,2025-12-06,In Stock,39.12,5633.28
+413,Best Keyboard 1L,Electronics,288,29,92,Supplier B,2025-11-20,In Stock,8.94,2574.72
+414,Organic Keyboard,Electronics,397,22,78,Supplier B,2025-11-15,In Stock,486.07,192969.79
+415,Premium Keyboard 500ml,Electronics,325,10,145,Supplier C,2025-10-06,In Stock,16.84,5473.0
+416,Classic Keyboard 500ml,Electronics,53,23,80,Supplier B,2025-11-06,In Stock,425.26,22538.78
+417,Premium T-Shirt Large,Clothing,471,24,167,Supplier D,2025-11-14,In Stock,357.27,168274.17
+418,Fresh T-Shirt Medium,Clothing,326,35,81,Supplier A,2025-11-21,In Stock,292.48,95348.48
+419,Best T-Shirt Small,Clothing,121,28,113,Supplier C,2025-11-23,In Stock,220.32,26658.72
+420,Classic T-Shirt 500ml,Clothing,162,38,128,Supplier C,2025-11-05,In Stock,351.86,57001.32
+421,Premium T-Shirt 500g,Clothing,55,19,173,Supplier A,2025-10-22,In Stock,72.38,3980.9
+422,Fresh T-Shirt 1L,Clothing,183,23,159,Supplier D,2025-11-09,In Stock,160.45,29362.35
+423,Organic Jeans Medium,Clothing,155,48,175,Supplier A,2025-09-24,In Stock,49.76,7712.8
+424,Classic Jeans 2kg,Clothing,495,32,165,Supplier D,2025-09-16,In Stock,78.42,38817.9
+425,Premium Jeans 1kg,Clothing,15,35,133,Supplier D,2025-09-28,Low Stock,133.78,2006.7
+426,Select Jeans 2L,Clothing,411,18,103,Supplier A,2025-10-09,In Stock,128.68,52887.48
+427,Premium Jeans 500g,Clothing,190,50,137,Supplier A,2025-12-02,In Stock,69.7,13243.0
+428,Best Jeans 1kg,Clothing,33,22,113,Supplier D,2025-12-03,In Stock,459.13,15151.29
+429,Classic Socks 2kg,Clothing,25,20,182,Supplier D,2025-12-03,In Stock,65.65,1641.25
+430,Fresh Socks Small,Clothing,181,23,196,Supplier B,2025-11-13,In Stock,194.45,35195.45
+431,Organic Socks 1L,Clothing,317,49,174,Supplier B,2025-11-25,In Stock,442.29,140205.93
+432,Fresh Underwear 2L,Clothing,196,18,53,Supplier D,2025-10-02,In Stock,242.12,47455.52
+433,Select Underwear 2L,Clothing,278,11,120,Supplier D,2025-10-25,In Stock,128.33,35675.74
+434,Fresh Underwear 2L,Clothing,289,42,54,Supplier C,2025-10-02,In Stock,391.81,113233.09
+435,Organic Underwear Large,Clothing,15,27,145,Supplier A,2025-10-09,Low Stock,17.9,268.5
+436,Best Underwear 2kg,Clothing,498,20,189,Supplier A,2025-11-14,In Stock,384.59,191525.82
+437,Select Underwear 500g,Clothing,469,13,85,Supplier B,2025-10-20,In Stock,136.93,64220.17
+438,Organic Jacket Large,Clothing,412,32,98,Supplier A,2025-10-08,In Stock,92.17,37974.04
+439,Best Jacket,Clothing,428,41,199,Supplier C,2025-09-16,In Stock,75.34,32245.52
+440,Fresh Jacket Small,Clothing,112,11,156,Supplier D,2025-10-25,In Stock,49.68,5564.16
+441,Organic Jacket,Clothing,367,21,129,Supplier C,2025-11-09,In Stock,104.72,38432.24
+442,Premium Jacket Large,Clothing,396,17,158,Supplier C,2025-09-24,In Stock,295.37,116966.52
+443,Organic Jacket 500ml,Clothing,165,18,163,Supplier B,2025-11-23,In Stock,295.08,48688.2
+444,Fresh Shoes 2kg,Clothing,355,49,112,Supplier C,2025-11-03,In Stock,91.23,32386.65
+445,Select Shoes,Clothing,375,28,140,Supplier B,2025-09-23,In Stock,408.15,153056.25
+446,Select Shoes Small,Clothing,200,46,169,Supplier A,2025-10-04,In Stock,474.65,94930.0
+447,Best Shoes 2kg,Clothing,113,50,108,Supplier A,2025-11-30,In Stock,460.91,52082.83
+448,Value Shoes 2kg,Clothing,163,20,75,Supplier A,2025-12-12,In Stock,373.94,60952.22
+449,Fresh Shoes Small,Clothing,34,32,51,Supplier C,2025-10-21,In Stock,136.28,4633.52
+450,Select Shoes Small,Clothing,214,20,58,Supplier D,2025-12-10,In Stock,28.83,6169.62
+451,Fresh Shoes 2kg,Clothing,245,46,56,Supplier B,2025-11-07,In Stock,275.28,67443.6
+452,Premium Diapers Small,Baby Care,487,16,143,Supplier A,2025-12-02,In Stock,150.98,73527.26
+453,Value Diapers 500ml,Baby Care,482,15,170,Supplier C,2025-10-09,In Stock,84.65,40801.3
+454,Best Diapers 1L,Baby Care,334,20,171,Supplier D,2025-11-27,In Stock,353.73,118145.82
+455,Premium Diapers Medium,Baby Care,209,45,172,Supplier C,2025-09-27,In Stock,168.89,35298.01
+456,Organic Diapers 500g,Baby Care,281,41,113,Supplier B,2025-10-16,In Stock,52.48,14746.88
+457,Organic Diapers Small,Baby Care,338,50,101,Supplier D,2025-10-20,In Stock,216.66,73231.08
+458,Premium Baby Food 500g,Baby Care,41,40,59,Supplier A,2025-10-01,In Stock,89.56,3671.96
+459,Classic Baby Food 500ml,Baby Care,135,15,159,Supplier D,2025-10-27,In Stock,238.12,32146.2
+460,Organic Baby Food 500ml,Baby Care,134,38,76,Supplier D,2025-09-16,In Stock,187.85,25171.9
+461,Classic Baby Wipes 1kg,Baby Care,356,16,175,Supplier A,2025-12-06,In Stock,284.3,101210.8
+462,Classic Baby Wipes 2L,Baby Care,116,45,170,Supplier A,2025-10-23,In Stock,209.92,24350.72
+463,Classic Baby Wipes 2L,Baby Care,443,40,76,Supplier B,2025-10-26,In Stock,212.22,94013.46
+464,Organic Baby Wipes Medium,Baby Care,17,42,128,Supplier B,2025-12-07,Low Stock,200.43,3407.31
+465,Value Formula Large,Baby Care,64,12,135,Supplier D,2025-09-26,In Stock,486.22,31118.08
+466,Select Formula 500ml,Baby Care,75,48,131,Supplier C,2025-10-21,In Stock,104.95,7871.25
+467,Select Formula Medium,Baby Care,282,30,69,Supplier C,2025-12-07,In Stock,48.08,13558.56
+468,Fresh Formula Small,Baby Care,267,36,179,Supplier A,2025-11-07,In Stock,394.34,105288.78
+469,Value Formula Large,Baby Care,493,16,126,Supplier A,2025-11-12,In Stock,285.46,140731.78
+470,Classic Formula Medium,Baby Care,450,32,130,Supplier D,2025-10-13,In Stock,393.94,177273.0
+471,Select Baby Shampoo 1L,Baby Care,88,27,122,Supplier D,2025-12-07,In Stock,288.15,25357.2
+472,Best Baby Shampoo,Baby Care,202,31,54,Supplier B,2025-11-22,In Stock,342.0,69084.0
+473,Select Baby Shampoo 1L,Baby Care,10,31,147,Supplier C,2025-09-26,Low Stock,460.81,4608.1
+474,Organic Baby Shampoo 1L,Baby Care,497,24,68,Supplier B,2025-11-03,In Stock,429.83,213625.51
+475,Select Baby Shampoo 1L,Baby Care,373,36,86,Supplier A,2025-10-10,In Stock,388.15,144779.95
+476,Fresh Baby Shampoo 500g,Baby Care,248,43,98,Supplier C,2025-11-19,In Stock,457.15,113373.2
+477,Classic Dog Food Large,Pet Care,206,18,106,Supplier A,2025-10-08,In Stock,37.48,7720.88
+478,Value Dog Food 500g,Pet Care,233,13,183,Supplier C,2025-09-18,In Stock,419.3,97696.9
+479,Organic Dog Food 2kg,Pet Care,325,17,175,Supplier A,2025-09-22,In Stock,412.64,134108.0
+480,Organic Dog Food 1L,Pet Care,445,40,148,Supplier C,2025-11-19,In Stock,299.05,133077.25
+481,Value Dog Food 1kg,Pet Care,145,11,200,Supplier D,2025-11-17,In Stock,375.74,54482.3
+482,Value Dog Food,Pet Care,113,24,108,Supplier B,2025-10-19,In Stock,391.02,44185.26
+483,Select Dog Food 500ml,Pet Care,495,10,107,Supplier D,2025-10-01,In Stock,259.07,128239.65
+484,Value Cat Food,Pet Care,311,29,163,Supplier C,2025-09-14,In Stock,401.43,124844.73
+485,Fresh Cat Food 2kg,Pet Care,154,43,185,Supplier D,2025-11-02,In Stock,232.2,35758.8
+486,Premium Cat Food Small,Pet Care,431,33,116,Supplier C,2025-10-15,In Stock,258.2,111284.2
+487,Select Cat Food Medium,Pet Care,141,50,149,Supplier C,2025-10-28,In Stock,243.46,34327.86
+488,Organic Cat Food 1kg,Pet Care,123,13,177,Supplier D,2025-09-19,In Stock,98.24,12083.52
+489,Select Cat Food Large,Pet Care,151,26,102,Supplier D,2025-11-04,In Stock,362.04,54668.04
+490,Fresh Cat Food Small,Pet Care,417,22,70,Supplier C,2025-11-15,In Stock,293.6,122431.2
+491,Select Cat Food 2L,Pet Care,481,32,174,Supplier C,2025-09-16,In Stock,320.97,154386.57
+492,Best Pet Toys Large,Pet Care,379,26,128,Supplier B,2025-11-23,In Stock,150.42,57009.18
+493,Select Pet Toys Medium,Pet Care,446,29,125,Supplier D,2025-10-27,In Stock,115.02,51298.92
+494,Organic Pet Toys 1kg,Pet Care,60,40,187,Supplier A,2025-10-13,In Stock,294.86,17691.6
+495,Best Pet Toys,Pet Care,256,17,198,Supplier D,2025-10-17,In Stock,40.25,10304.0
+496,Organic Pet Toys 500ml,Pet Care,70,22,88,Supplier C,2025-11-29,In Stock,31.76,2223.2
+497,Best Pet Toys 1L,Pet Care,92,15,64,Supplier D,2025-11-27,In Stock,75.9,6982.8
+498,Select Pet Toys Large,Pet Care,231,27,175,Supplier B,2025-09-20,In Stock,160.14,36992.34
+499,Best Pet Toys Large,Pet Care,45,18,77,Supplier D,2025-11-24,In Stock,247.34,11130.3
+500,Fresh Litter 1L,Pet Care,102,33,133,Supplier A,2025-09-16,In Stock,194.74,19863.48
+501,Classic Litter 2L,Pet Care,320,25,183,Supplier B,2025-11-11,In Stock,99.34,31788.8
+502,Organic Litter Large,Pet Care,156,20,103,Supplier A,2025-11-02,In Stock,55.84,8711.04
+503,Organic Litter 1kg,Pet Care,268,31,130,Supplier D,2025-11-15,In Stock,230.68,61822.24
+504,Organic Litter 1L,Pet Care,485,35,62,Supplier A,2025-09-18,In Stock,182.83,88672.55
+505,Value Litter Large,Pet Care,258,20,126,Supplier A,2025-09-14,In Stock,109.54,28261.32
+506,Select Pet Treats Small,Pet Care,394,44,96,Supplier A,2025-11-13,In Stock,190.72,75143.68
+507,Premium Pet Treats Medium,Pet Care,353,17,124,Supplier D,2025-10-23,In Stock,328.52,115967.56
+508,Fresh Pet Treats Medium,Pet Care,78,23,106,Supplier A,2025-10-31,In Stock,275.9,21520.2
+509,Fresh Pet Treats Medium,Pet Care,310,18,122,Supplier D,2025-10-04,In Stock,332.93,103208.3
+510,Best Pet Treats,Pet Care,54,41,143,Supplier B,2025-11-08,In Stock,63.28,3417.12
+511,Value Pet Treats 1kg,Pet Care,183,36,69,Supplier C,2025-10-31,In Stock,416.59,76235.97
+512,Premium Pet Treats 2L,Pet Care,477,40,77,Supplier C,2025-10-28,In Stock,250.7,119583.9
+513,Premium Pet Treats Small,Pet Care,427,46,51,Supplier D,2025-10-14,In Stock,337.46,144095.42
+514,Classic Vitamins 2L,Health & Wellness,463,26,141,Supplier B,2025-10-07,In Stock,42.15,19515.45
+515,Organic Vitamins 1kg,Health & Wellness,89,12,82,Supplier C,2025-10-17,In Stock,234.82,20898.98
+516,Classic Vitamins 2kg,Health & Wellness,435,12,134,Supplier A,2025-11-23,In Stock,215.87,93903.45
+517,Select Protein Powder Large,Health & Wellness,489,49,164,Supplier C,2025-11-30,In Stock,167.69,82000.41
+518,Organic Protein Powder 2kg,Health & Wellness,492,39,135,Supplier C,2025-10-09,In Stock,95.52,46995.84
+519,Select Protein Powder 1L,Health & Wellness,408,20,75,Supplier A,2025-11-11,In Stock,400.95,163587.6
+520,Select Protein Powder Small,Health & Wellness,53,36,153,Supplier D,2025-12-02,In Stock,490.88,26016.64
+521,Select Protein Powder 1L,Health & Wellness,183,49,69,Supplier A,2025-11-26,In Stock,94.72,17333.76
+522,Fresh Protein Powder 1L,Health & Wellness,23,14,73,Supplier C,2025-10-10,In Stock,60.9,1400.7
+523,Premium Protein Powder 2L,Health & Wellness,289,24,117,Supplier C,2025-09-29,In Stock,384.93,111244.77
+524,Best Protein Powder,Health & Wellness,127,40,177,Supplier C,2025-10-28,In Stock,52.14,6621.78
+525,Classic Supplements 2L,Health & Wellness,5,20,118,Supplier D,2025-10-09,Low Stock,446.57,2232.85
+526,Classic Supplements Large,Health & Wellness,123,31,89,Supplier C,2025-09-29,In Stock,42.06,5173.38
+527,Best Supplements 500g,Health & Wellness,418,25,188,Supplier A,2025-09-29,In Stock,277.5,115995.0
+528,Fresh Supplements,Health & Wellness,228,30,92,Supplier A,2025-09-24,In Stock,226.81,51712.68
+529,Select First Aid Small,Health & Wellness,285,45,67,Supplier A,2025-12-01,In Stock,55.81,15905.85
+530,Classic First Aid,Health & Wellness,455,42,142,Supplier B,2025-09-19,In Stock,481.77,219205.35
+531,Organic First Aid 2kg,Health & Wellness,432,39,157,Supplier C,2025-09-28,In Stock,413.53,178644.96
+532,Classic First Aid,Health & Wellness,186,38,181,Supplier A,2025-09-23,In Stock,301.98,56168.28
+533,Classic First Aid 500g,Health & Wellness,324,28,118,Supplier C,2025-12-04,In Stock,6.09,1973.16
+534,Premium First Aid Large,Health & Wellness,380,36,160,Supplier A,2025-12-06,In Stock,248.75,94525.0
+535,Best First Aid 500g,Health & Wellness,201,23,200,Supplier D,2025-12-03,In Stock,97.83,19663.83
+536,Select First Aid 2kg,Health & Wellness,474,50,162,Supplier A,2025-09-20,In Stock,58.34,27653.16
+537,Select Thermometer,Health & Wellness,255,10,52,Supplier A,2025-10-08,In Stock,478.31,121969.05
+538,Fresh Thermometer,Health & Wellness,471,21,124,Supplier B,2025-11-14,In Stock,244.05,114947.55
+539,Premium Thermometer 500ml,Health & Wellness,164,42,190,Supplier D,2025-09-18,In Stock,330.47,54197.08
+540,Best Thermometer 500g,Health & Wellness,496,28,90,Supplier D,2025-10-19,In Stock,140.43,69653.28
+541,Value Thermometer 500ml,Health & Wellness,262,29,180,Supplier C,2025-11-02,In Stock,303.25,79451.5
+542,Select Thermometer 500g,Health & Wellness,148,32,102,Supplier B,2025-12-07,In Stock,104.44,15457.12
